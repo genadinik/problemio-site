@@ -1,0 +1,205 @@
+/* layout styles across the problemio project */ 
+
+html 
+{ 
+	background-color: #ECE5B6;
+	#4a4647; 
+}
+
+body, html 
+{
+	padding: 5px;
+	
+}
+
+body 
+{
+	font-family:  "Century Gothic",Helvetica,Arial,sans-serif;
+	margin: 0;
+	padding: 0;
+	font-size: 1.3em;
+	#background-color: #5C5957;
+	#background-color: #4a4647;
+	 
+	
+	
+}
+
+ /* makes the background of the top bar gray */
+.container 
+{
+	position: relative;
+	background-color: white;
+    
+	overflow:hidden;
+	width:1000px;
+	margin: 0 auto;
+	
+	-moz-border-radius: 15px;
+	border-radius: 15px;
+}
+
+.container_home 
+{
+	position: relative;
+	background-color: white;
+    
+	overflow:hidden;
+	width:1000px;
+	margin: 0 auto;
+}
+
+div#bd 
+{
+       /* background-color: #f5f6f6; */ /* some form of gray */
+        background-color: white;
+        border-style:solid;
+        border-width:1px;
+}
+	
+	
+/* styles for banner: */ 
+.banner 
+{
+	position: relative;
+	height: 40px;
+	background-size:100%;
+	#background-color: #4a4647;
+	
+	
+}
+
+.site_title 
+{
+	float:left; 
+	margin-top: -3px;
+	margin-left: 10px;
+
+ 	font-weight: bold;
+	color: #ffce2e;
+	text-shadow: 2px 2px 2px rgba(0,0,0,0.8);
+	font-size:2.5em;
+	text-align: left
+	text-color: black;
+	width: 300px;
+}
+
+.site_login 
+{
+    width: 700px;
+    float:right; 
+    position: absolute;
+    right: 10px;
+    bottom: 10px; 
+	font-size: 90.0%;
+    color: gray;
+
+    text-align: right;
+    text-align: bottom;
+
+}
+
+
+
+
+/* styles for basic template */
+.content .basic
+{
+	background: #fff;
+	padding: 15px;
+	border: 1px solid #888;
+	
+	border-color: gray; 
+	text-align: left;
+}
+
+.content .basic h1{
+	font-size: 2em;
+	font-weight:bold;
+	text-align: center; 
+}
+
+.content .basic h2{
+	font-size: 1.5em;
+	font-weight:bold;
+}
+
+.content .basic h3{
+	font-size: 1.0em;
+	font-weight: bold;
+}
+
+#layout 
+{ 
+	/*margin:auto; */
+	#margin-top: 5px;
+	padding-right: 20px;
+	padding-left: 20px;
+		
+	text-align:left; 
+		
+   /*     background-color: #EDEDED; */
+
+}
+
+label span 
+{
+  float: left;
+  width: 15em;
+}
+
+p.half_text
+{
+	font-size: 80.0%;
+	font-type: arial;
+	
+}
+
+span.half_text
+{
+	font-size: 80.0%;
+	font-type: arial;
+	
+}
+
+p.half_height
+{
+	margin: 5px 0;
+}
+
+.index_problem_title:visited
+{
+	font-weight:bold;
+	text-decoration: none;
+}
+
+.index_problem_title
+{
+	font-weight:bold;
+	text-decoration: none;
+}
+
+.index_problem_title:hover 
+{
+	text-decoration:underline;
+	color: gray;
+}
+
+footer a
+{
+	color: white;
+}
+
+div.footer 
+{
+text-align: center;
+color: white;
+background-color: black;
+font-family:arial,times,serif;
+font-size:16px;
+line-height:200%;
+position:relative;
+float:right;
+style: clear:both;
+width: 1000px;
+}

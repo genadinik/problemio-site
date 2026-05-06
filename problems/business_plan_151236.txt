@@ -1,0 +1,153 @@
+Business Plan For:  
+
+
+Discussion
+
+
+
+Detailed Product Overview
+
+The Georgian is a platform (website) that gives auto insurance buyers an easier way of obtaining quotes and will have an agency that reviews the quotes, issues, and services the accounts.
+
+The platform itself will have software to take the 6 pieces of information the customer provides and expand it to form a proposal capable of issuing. 
+
+The information needed from the client- 
+
+Full Name
+Date of Birth
+Physical Address
+Drivers License Number
+VIN Number (if we cannot find any data that can help us/ or develop software to analyze a picture of the VIN precisely/ QR Code.)
+Email Address
+
+The Full Name and Date of Birth will Order Loss Report
+The Full Name and Drivers License Number will run the MVR
+
+We should have software to show prior insurance for the client. (Most of the carriers we will use already have this software)
+
+In regards to the selection of coverages we will have four packages- State Minimum 25/50, Basic 50/100, Standard 100/300, Premium 250/250, or Custom Limits.
+All policies can have custom adjustments from the insured.
+
+The Customer Experience:
+Enter- TheGeorgian.com
+Type in- Full Name
+Physical Address
+Drivers License Number
+VIN Number
+Email
+
+Choose Coverage Type:
+State Minimum 25/50
+Basic 50/100
+Standard 100/300
+Premium 250/250 or
+Custom Limits
+
+Hit Quote
+
+The customer will see The Georgian’s best available quote based on price with reviews of the carrier.
+
+The customer will have a quote number that is generated with a phone number to The Georgian’s physical location where a CSR or Agent looks through, collects payment, and issue’s the policy.
+
+The receipt and ID card’s will automatically be sent to the insured’s provided email.
+
+If the customer for some reason does not get a price that is cheaper than his current carrier The Georgian will re run the insured’s data through our system every year and send the quote to the customers email.
+
+This whole process should take no longer than 10 minutes.
+
+Why This Is Needed In The Marketplace
+
+The personal lines insurance industry is moving in a different direction as the client is more in tune with technology and prefer comparing prices online. The 2011 ComScore and JD Power auto insurance shopping reports show that most online consumers are getting automotive insurance quotes through multiple carriers and that these consumers are spending an average of two or three days gathering quotes. Most are entering the same data into multiple websites.
+JD Power & Associates has reported that 2010 was the first time a majority of insurance shoppers (54%) initiated their policy purchase process by applying for a quote online. Websites have become the dominant lead generation channel and the second most important distribution related factor for the consumer, second only to the local agent. 50% of these online quotes, however, still are closed by the agent or call center representative according to JD Power & Associates. Which is why it is important to still have the agency model but take advantage of the web platform for price indication to satisfy the consumers desire to get indications online.
+
+One of the most important features of an agency model platform (website) is that agencies have multiple carriers versus the direct carriers that only have one: so we eliminate the hassle for the consumer to have to submit their information on multiple websites, instead only having to submit their information once into an agency platform that has 20 carriers for instance. Eliminating the two to three day process for the consumers to a process that takes a matter of minutes.
+
+Current Stage and Progress Thus Far
+
+Beginning- laying out the steps needed to get to the end product. 
+Exactly what data we will need to get to the issue stage and how much data can we gain off the users initial 5 items.
+The total cost of the website, marketing, software, data insurance, E & O insurance, and CSR’s salary.
+
+Target Market and Users
+
+Our target market is personal auto insurance customers. Our specific target for clients would be 18-60 years of age that have access to a computer/tablet/smartphone and are Georgia citizens.
+
+As indicated earlier the target market already consists of over 50% of the total personal lines market.
+
+Major Challenges
+
+The marketing standpoint- We will need traffic to our website in order to be on top of search pages so the potential buyers will have access to our platform. If they never find our website they will still use direct carriers’ websites. A sound marketing strategy will be extremely important for our product.
+
+Market Size
+
+2014-$6,276,152,000
+2015-$6,857,411,000
+2016-$7,571,988,000
+2017-$8,614,981,000
+in total premium written in the state of Georgia for personal automobile.
+
+50 percent of the total written premium in Georgia is initiated online where the average customer spends two to three days inputting the same data into multiple websites (ex. State Farm, Geico, Esurance, Progressive, etc.)
+
+The target market for The Georgian is this 50 percent written over the internet from direct carriers.
+
+50 percent of $8,614,981,000 is $4,307,490,500
+
+I believe the 4 billion in written personal auto insurance in Georgia is enough for independent agency carriers to invest in The Georgian platform to take some of the market share back from the Direct Carriers.
+
+Competition and How This Business Is Different
+
+There is a business called Compare that a UK insurance company started in the US with a lot of capital and is backed by Google. The problem I see with their model is they are all over the US. The Georgian (hence the name) is only available for Georgia residents. Also Compare is just a comparing website (it is just them and the provider), after they get pricing for their client they are directed to the certain insurance carrier for issue. Right now there are no agencies doing this, I believe the big carriers will be more interested in The Georgian because we are still doing everything we normally do in writing new business, just the technology and software is doing most of the work on the front in (price indication). The Georgian’s insurance carriers will still rely on us to service our clients policies. At the same time taking more market share from the direct carriers. 
+
+Direct carriers are going to be our biggest competitor as they have unlimited capital to advertise online. 
+
+The agency model’s advantages far outway the direct carriers model if we can just get enough traffic to keep our platform on top of the web searches like “Auto Insurance Georgia”.
+
+Marketing Plan
+
+The marketing plan will be search engines- when Georgia citizens search “Auto Insurance Georgia” I want The Georgian to be near the top of the search page.
+The Georgian is a good marketable name for someone looking to buy insurance as they can relate to the seller being from Georgia.
+It will be important to hire strategic partners with a strong social media presence (using Instagram, Facebook, Snapchat, etc.).
+The Georgian will only insure Georgia residents (if you do not have a Georgia Drivers License you will not be able to access our platform, creating an exclusive aspect).
+I would like to advertise during sporting events in Georgia (banners, commercials, tv, radio, & newspaper).
+See if the IA carriers will be willing to pay for marketing cost to increase their market share for personal lines from the direct carriers.
+
+Previous Funding and Future Funding Needs
+
+Expenses
+
+Cost of Website & Software Development= $150,000 from Soltech, Inc.
+Cost of Marketing
+Cost of getting The Georgian near the top of search engines (ties in with marketing & software development).
+Cost of CSR’s salary
+Cost of E & O insurance
+Cost of Data Protection
+Cost of Business Licensing
+Cost of Rent & Utilities (Phone, Internet, Printing, Paper, Supplies, etc).
+Cost of the Domain name TheGeorgian.com= $5,000
+
+Current Team and Required Skillsets
+
+CEO- Management of CFO & COO
+
+CFO- Handles all the numbers & Investors
+
+COO- Manager of the day to day operation
+
+CSR’s- Services the customers accounts
+
+Strategic Partner’s- must have a strong social media presence and will market our product through their Facebook, Instagram, Snapchat, etc.
+
+Investors- Independent Agency Carriers
+
+Business and Revenue Model
+
+Doing business as The Georgian. 
+The web platform will be thegeorgian.com
+
+Costs and Economics of the Business
+
+See Business & Revenue model
+
+Plan For Growth and Scale
+
+See business & revenue model

@@ -1,0 +1,84 @@
+Business Plan For:  IT Solutions Provider
+
+
+Discussion
+
+PLANNING
+
+
+
+Detailed Product Overview
+
+Email accounts for small to medium sized businesses. 
+
+Why This Is Needed In The Marketplace
+
+Current solutions a high cost to operate, misses on some key points where employees wish it worked better or differently. Workarounds to accomplish their job are being deployed, and a better way makes markets and companies more efficient.
+
+Current Stage and Progress Thus Far
+
+First prototype built and tested for 1 year thanks to Joseph Penney using it at Penney Electrical Corporation.
+
+Additionally, product has been tested on a larger pool of employees. By volunteering at slavefreetrade  Danny offered his code to host 50+ accounts, including an account for each employee and forwarding accounts like support@slavefeeetrade.org. He gained the trust of his fellow volunteers at slavefreetrade, who happen to be scattered across the world. He was grateful for the experience to grow as a person and technically as a business, and worked with exceptional programmers who’ve been programming for many years. This included a prodigy programmer with +40 years experience whom worked for a industry famous programer, and inventor of an encryption algorithm that changed the world of internet security.
+
+This proof of concept achieved more than expected, Danny began receiving attention from large database vendors like Oracle and venture capitalists asking if sbo will take an investment. 
+
+What’s more than the above achievement, valuable insight into what the product was missing was discovered and an upgrade has been built and tested internally.
+
+The Initial product is under consumption to friends and family, version 1 with the simplest implementation. The stall in sales and widespread distribution is blocked until the funding and copyright requirements are resolved.
+
+Upgrade is built and planned, awaiting copyright requirements from an author of a single piece of code. See funding rounds for more info.
+
+Target Market and Users
+
+Small business owners and startups. The initial sales have proven the most likely customer to buy our product is a company who is not happy with their current email solution and is frustrated by either the cost or what it can do.
+
+Major Challenges
+
+Pain points of the current sbo system being offered to organizations are the lack of tools to customize and manage their email service. The obstacle blocking an upgrade to the system is outlined below.
+
+Biggest challenge faced yet is to determine royalty cost paid to the author of a single piece of code. Once this cost point is finalized, a system upgrade makes the system more better, legally for sbo, and more lovable to customers.
+
+
+
+Market Size
+
+It’s like, really big.
+
+https://www.statista.com/statistics/456500/daily-number-of-e-mails-worldwide/
+
+Competition and How This Business Is Different
+
+Competing quality corporate email providers all charge on a per user/ per month basis. We charge a flat rate per month, and provide the service with higher storage quotas and richer integration and operability.
+
+SBO is not a reseller of anyone’s software. The product is a collection of open core software systems, coupled with the proper selection of security protocols to make integrations with other systems easier and more secure than ever before.
+
+Marketing Plan
+
+Word of mouth to start. This business plan’s goal is to explain the goal and mission, and ease the worry in all the minds Danny most likely affected with his obscure and abstract brainwaves.
+
+Plus, all you have been asking to see a business plan and my verbal explanation just wasn’t cutting it.
+
+Previous Funding and Future Funding Needs
+
+Seed round. Shared equity with family, 1 convertible debt note given to Mary O’Quinn, in the amount of $1K. A portion of shares was issued to Mary, in the amount of $650 for 0.00065% of total company shares. 
+
+First unsuccessful equity fund raising attempt failed to materialize. The amount of 10M was determined as too much for the initial pre-money transaction. From family and friend suggestions, a smaller amount for less equity is underway. Next attempt planned for 4.5M in exchange for 4.5% of total companies shares. 
+
+Total amount of shares to be determined.
+
+Current Team and Required Skillsets
+
+One man show made possible by the love and support of friends and family.
+
+Business and Revenue Model
+
+Wait for copyright 
+
+Costs and Economics of the Business
+
+Wait for copyright.
+
+Plan For Growth and Scale
+
+Secure funding, begin adding infrastructure and building a team. Evaluate options to scale and compare cost of outsourcing vs internalizing the server hardware.

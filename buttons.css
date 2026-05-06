@@ -1,0 +1,114 @@
+    
+    .button
+    {
+
+      #color: white; 
+      #background: #4E9CAF;    
+    
+      -moz-border-radius:3px;
+      -webkit-border-radius:3px;
+      border-radius: 3px;
+      border: 1px solid #ABABAB;
+      background-image: -webkit-gradient(linear, left top, left bottom, from(#E1E1E1), to(#F7F7F7));
+      background-image: -webkit-linear-gradient(top, #E1E1E1, #F7F7F7);
+      background-image: -moz-linear-gradient(top, #E1E1E1, #F7F7F7);
+      background-image: -ms-linear-gradient(top, #E1E1E1, #F7F7F7);
+      background-image: -o-linear-gradient(top, #E1E1E1, #F7F7F7);
+      background-image: linear-gradient(top, #E1E1E1, #F7F7F7);
+      filter: progid:DXImageTransform.Microsoft.gradient(startColorStr='#E1E1E1', EndColorStr='#F7F7F7');
+      padding: 6px;
+
+      text-transform: uppercase;
+      font: 100% "League Gothic", Helvetica, Arial, sans-serif;
+      text-decoration:none;
+      
+           
+    }
+    
+    .button:hover
+    {
+      border: 1px solid #ABABAB;
+      color: #303030;
+      background-image: -webkit-gradient(linear, left top, left bottom, from(#F7F7F7), to(#E1E1E1));
+      background-image: -webkit-linear-gradient(top, #F7F7F7, #E1E1E1);
+      background-image: -moz-linear-gradient(top, #F7F7F7, #E1E1E1);
+      background-image: -ms-linear-gradient(top, #F7F7F7, #E1E1E1);
+      background-image: -o-linear-gradient(top, #F7F7F7, #E1E1E1);
+      background-image: linear-gradient(top, #F7F7F7, #E1E1E1);
+      filter: progid:DXImageTransform.Microsoft.gradient(startColorStr='#F7F7F7', EndColorStr='#E1E1E1');
+      -webkit-box-shadow: 0px 0px 5px rgba(0,0,0,0.10) inset;
+      -moz-box-shadow: 0px 0px 5px rgba(0,0,0,0.10) inset;
+      box-shadow: 0px 0px 5px rgba(0,0,0,0.10) inset;
+    }
+    
+/* Nice yellow buttons */
+a.link_button {
+font-weight: bold;
+font-size: 1.2em;
+-moz-border-radius: 14px 14px 14px 14px;
+-webkit-border-radius: 14px;
+border-radius: 14px;
+    
+background: #ffce2e;
+color: #444;
+text-shadow: 1px 1px 1px rgba(256, 256, 256, 0.9);
+    
+-moz-box-shadow: 3px 3px 3px rgba(0,0,0,0.3);
+-webkit-box-shadow: 3px 3px 3px rgba(0,0,0,0.3);
+box-shadow: 3px 3px 3px rgba(0,0,0,0.3);
+     
+border: 1px solid #444;
+cursor: pointer;
+text-decoration: none;
+padding: 5px 6px;
+margin-top: 0;
+margin-left:0;
+margin-right: 2px;
+
+float:none; 
+display: inline-block;
+
+}
+a.link_button:hover {
+background: none repeat scroll 0 0 #ff0;
+color: #000;
+}    
+
+
+
+
+
+a.ovalbutton{
+background: #ffce2e; no-repeat top left;
+display: block;
+float: left;
+font: normal 13px Tahoma; /* Change 13px as desired */
+line-height: 16px; /* This value + 4px + 4px (top and bottom padding of SPAN) must equal height of button background (default is 24px) */
+height: 24px; /* Height of button background height */
+padding-left: 11px; /* Width of left menu image */
+text-decoration: none;
+}
+
+a:link.ovalbutton, a:visited.ovalbutton, a:active.ovalbutton{
+color: #494949; /*button text color*/
+}
+
+a.ovalbutton span{
+background: transparent url('media/oval-gray-right.gif') no-repeat top right;
+display: block;
+padding: 4px 11px 4px 0; /*Set 11px below to match value of 'padding-left' value above*/
+}
+
+a.ovalbutton:hover{ /* Hover state CSS */
+background-position: bottom left;
+}
+
+a.ovalbutton:hover span{ /* Hover state CSS */
+background-position: bottom right;
+color: black;
+}
+
+.buttonwrapper{ /* Container you can use to surround a CSS button to clear float */
+overflow: hidden; /*See: http://www.quirksmode.org/css/clearing.html */
+width: 100%;
+}

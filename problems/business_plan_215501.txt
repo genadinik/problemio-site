@@ -1,0 +1,71 @@
+Business Plan For:  
+
+
+Discussion
+
+
+
+Detailed Product Overview
+
+Easily commit to purchasing an item and setup a lay-a-way plan to purchase the item. Provide the ability to share with others and have them contribute. 
+Features wishlists and registry functionality. 
+Partner with retail sites and integrate to allow for featured products as well as catalog of products. Full integration into retail sites as well as Amazon or other online distribution sites (TBD). 
+
+Why This Is Needed In The Marketplace
+
+The site is dedicated and specific to kids setting up and sharing their items and wishlists very easily.  There is a population that wither cannot or will not purchase items for kids without financial concern. The site provides the ability for the kid, relatives and friends to assist in the purchase process. 
+
+Current Stage and Progress Thus Far
+
+Company Name needed 
+Website storyboard needed
+
+Target Market and Users
+
+Kids are the primary target market. This is important because it dictates the design of the user interface as well as the ease of use.
+
+Major Challenges
+
+Website development 
+
+Integration with retailers and online distribution sites
+
+Price protection. 
+
+Market Size
+
+
+
+Competition and How This Business Is Different
+
+Amazon has wishlists and credit purchasing
+
+Retail stores have lay-a-way
+
+Marketing Plan
+
+
+
+Previous Funding and Future Funding Needs
+
+
+
+Current Team and Required Skillsets
+
+Developers - platform TBD. 
+Front end developer. 
+Google search words expert
+Marketing expert
+B2B sales to target retail and online distributors. 
+Accounting expert / CFO / Controller 
+
+Business and Revenue Model
+
+We keep profit if price drops. We change 2.5% service fee.  We keep service fee after 180 days of no purchase is made (is this legal?). 
+
+Costs and Economics of the Business
+
+
+
+Plan For Growth and Scale
+

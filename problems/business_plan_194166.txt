@@ -1,0 +1,306 @@
+Business Plan For:  Electric addendum Northway
+
+
+Discussion
+
+BCG-Kevin Snyder & Shawn Grow 50/50
+
+The Crossroads- Kevin Snyder & Shawn Grow 50/50
+ 
+EnvironMine-Kevin Snyder & Shawn Grow 43/43
+Kevin Klawon 7% & Hondo Imwalle 7%
+
+GangMine- Kevin S & Shawn 47/47 David Meek 6%
+
+Smart Edge- Kevin S, Shawn, Kevin K, Hondo 25/25/25/25 
+
+EdgeConnect- Shawn Grow & Kevin Snyder less development %  TBD 
+
+PingMine- JP & BCG 50/50 profit split
+
+Detailed Product Overview
+
+AMENDMENTS
+
+Good guy clause- In the event The BlockChain Gang LLC is forced to cease operations or relocate due to an unforeseen change in the markets or business model we reserve the right with 45 days written notification to forfeit our deposit to nullify this lease and remove our equipment. In addition, a hand written notice and 45 days to vacate would be required by Certa for any reason there would be need that required Boss Properties and The BlockChain Gang to vacate or relocate our data center resulting in the termination of the lease agreement.  
+
+7.2 Electrical Improvements to Be Made by Tenant. Regardless of the amount of electric is supplied to the Building, the Tenant at its sole costs and expense can engage EnvironMine’s or The BlockChain Gang’s engineering team, or another electrical vendor acceptable to Landlord to separate the 2MWs of electric supplied to the data network. The electricity is supplied to the Leased Premises and the electricity to the Leased Premises shall be separately metered and or sub-metered. With the electricity sub-metered, in addition to the Security Deposit required by the power provider, the Tenant shall also pay an electricity deposit adjusted annually based upon the average monthly electrical cost over the past twelve months in addition to an initial deposit required by the power provider if additional is necessary or required. All of the electrical improvements shall be completed, and the Leased Premises shall be separately metered or sub-metered within ninety (90) calendar days of the date the tenants execute this Lease time being of the essence. All electrical work shall be at Tenant’s sole cost and expense and must be approved by Landlord in advance, such approval shall not be unreasonably withheld, conditioned, or delayed. Prior to requesting the Landlord’s approval, the Tenant shall supply to the Landlord detailed electrical plans and specifications of the Tenant’s proposed electrical improvements All Tenant electrical improvements shall be completed in accordance with all applicable government, codes, rules, regulations, statutes or ordinances and prior to performing any electrical improvements, the Tenant shall apply for and obtain a electrical permit to install the electrical improvements and obtain and pass all applicable government electrical inspections and provide proof of the same to the Landlord. Upon completion of the electrical improvements the Tenant shall provide to the Landlord mechanic’s lien releases from any and all contractors that Tenant engaged to perform the electrical improvements or any improvements. Tenant hereby agrees to indemnify, defend, and hold harmless Landlord from and against any and all fees, fines, damages, costs, expenses, and/or liabilities including but not limited to reasonable attorneys' fees resulting directly or indirectly from any breach of this Section by Tenant.
+
+Why This Is Needed In The Marketplace
+
+2.​Rent.
+
+​2.1​Rent Initial Term. Tenant shall pay to Landlord as “Rent” for the Initial Term, in legal tender and in immediately available funds, at Landlord's office at 2623 Erie Avenue, Cincinnati, Ohio 45208, or as directed from time to time by Landlord's notice. During the first year of the Initial Term, the Tenant shall pay the Landlord Rent in the annual amount of Twenty Four Thousand Dollars in equal monthly installments of Nine Thousand Dollars ($3,000.00) per month the first year of the Initial Term. The Rent shall increase at a rate of three (3%) per year each after the first year of the Initial Term. At the commencement of the second year of the Initial Term, the Rent shall be Twenty Four Thousand Seven Hundred and Twenty Dollars ($37,080.00) paid in equal monthly installments of Two Thousand and Sixty Dollars ($3,090.00).
+ 
+​2.2​Rent During Renewal Options.  If Tenant exercises any of the Renewal Options, the Rent shall also increase at a rate of three (3%) per year over the most recent prior year. All Rent shall be due and payable in advance on the first day. of each month during the Term, time being of the essence. All Rent shall be delivered to Landlord at its notice address, or at such other place as Landlord may designate by written notice to Tenant. All Rent shall be paid to Landlord by Tenant without demand, the same being hereby waived by Tenant, and without any set-off, counterclaim, deduction, or recoupment whatsoever.
+​
+2.3 Rent Due Date.  All Rent shall be due and payable in advance on the first day of each month during the Lease Term, time being of the essence. All Rent shall be delivered to Landlord at its notice address, or at such other place as Landlord may designate by written notice to Tenant. All Rent shall be paid to Landlord by Tenant without demand, the same being hereby waived by Tenant, and without any set-off, counterclaim, deduction, or recoupment whatsoever.
+ 
+3 Security Deposit. Upon the execution of this Lease, Tenant has deposited with Landlord the full sum of Two Thousand Dollars ($3,000.00) (“Security Deposit”) as security for the full and faithful performance of every provision of this Lease to be performed by Tenant. If Tenant defaults in the performance of any provision of this Lease, including (but not limited to) the provisions relating to the payment of Rent, Landlord may use, apply, or retain all or any part of this Security Deposit for the payment of any Rent or any other sum in default or for the payment of any other amount which Landlord may spend or become obligated to spend by reason of Tenant’s default or to compensate Landlord for any other loss, cost, or damage which Landlord may suffer by reason of Tenant’s default. If any portion of the Security Deposit is so used or applied, Tenant shall, within five (5) days after written demand therefor, deposit cash with Landlord in an amount sufficient to restore the Security Deposit to its original amount, and Tenant’s failure to do so shall be a breach of this Lease. Landlord shall not, unless otherwise required by law, be required to keep this Security Deposit separate from its general funds, nor pay interest to Tenant. If Landlord is required to maintain the Security Deposit in an interest-bearing account, Landlord will retain the maximum amount permitted under applicable law as a bookkeeping and administrative charge. If Tenant shall fully and faithfully perform every provision of this Lease to be performed by it, the Security Deposit or any balance thereof shall be returned to Tenant (or, at Landlord’s option, to the last transferee of Tenant’s interest hereunder) at the expiration of the Lease Term and upon Tenant’s vacation of the Leased Premises. Landlord shall have the right to transfer any Security Deposit held to any purchaser of the Building. Upon such transfer, Tenant shall look solely to such purchaser for return of the Security Deposit, and Landlord shall be released from any liability with respect to the Security Deposit.
+
+Current Stage and Progress Thus Far
+
+The BlockChain Gang LLC 
+Project Development Fee for Northway Mining’s 5MW data network located in The Crossroads facility at 250 Northwoods Blvd. Vandalia, Ohio 45377
+
+Per the mutual agreement between the two groups. Shawn and Kevin were to and have negotiated on behalf of Northway their desired space directly below the transformer room in the 30k sqft bowling alley area requested by the Northway group. The two of us have negotiated with multiple energy providers to ensure we receive the needed rate for the project. We have utilized and leveraged our power consumption and load shape model putting companies against each other while managing and planning the load shape with our UDRI team to maintain a friendly relationship with the utility. We have cultivated the relationship with Certa throughout this process and now this week we are laying out our plan to purchase and take possession of the entire facility ensuring Northway Mining a long term tenancy if they so desire. The lease is prepared and in Northway’s hands to sign. The preliminary rates for the power pricing quotes are coming in and are all in line with what we need to make this work. 5 and a half cents or so. Understanding the power costs and purchasing power are never ending tasks and negotiations so the sooner we start buying power and the more power we buy the easier and cheaper that process will become for all of us. 
+The agreement was $100k in value development fee delivered to The BlockChain Gang as follows.  $25k in USD for development fee due at the time we have a signed deal between Northway Mining and Certa. 
+The remaining $75k balance was to be compensated with mining hardware we understood to be 325 S9Js or the equivalent delivered at the time Northway moves in the building. We would be agreeable to $12500 down Monday Feb 11th with the remaining $12500 paid the following Monday Feb 18 or upon Northway moving it the building. Whichever comes first.
+
+Target Market and Users
+
+THE BLOCKCHAIN GANG INVESTMENT PORTFOLIO 
+Prepared for Jim Ping and Adam 
+4MW Mezzanine Data mine— 50% pf the profit for financing the project. 
+GangMine.com— 14% of the company for $42k
+EnvironMine LLC— 10% of the company for $50k
+EnvironMine IP load-shape patent—10% for $25k
+The Crossroads Business Park—10% for 25k
+The Crossroads RV dealership—40% for financing the project and providing RV inventory.
+
+Major Challenges
+
+Ping Mine Financing 
+$6k NY move expense
+$170k NY data equipment 
+$50k May 7 week 1 development expense 
+$226k Total financed as of May 7
+
+To Date May 14 p&l
+$170,000 equipment purchase
+$1,600 trucking
+$5,000 NY expenses: fuel,hotel,labor etc.
+$13,500 Certa rent + deposit 
+$8,500 Engineering deposit
+$4,000 worldwide: racks,fans,cords,fiber boards
+$2,000 office computer Quick books office supplies 
+$2,000 PJ Conboy Legal
+$2,500 move in, GPU assembly, miner network labor 
+Total $209,100.
+
+$50k May 15 funding 
+
+May 15th $50k budget breakdown
+$8500 engineer balance paid
+$7500 Mendelson for pod materials
+$3500 june rent
+$7500 3 data pods labor plus some menards materials
+$4500 racks and materials from payless dist center
+$2500 amazon for electronic equipment 
+$3400 Power Solutions for transformer certifications
+$1700 UDRI labor
+$10,000 down on transformers w balance of $17k left
+
+
+June 12th
+$276 total funding from Ping to date plus
+Funding still needed 100k w $42,500 returned Dec 2019
+$42,500 IGS power deposit due Friday June 15 to ensure our rate takes effect July 1st
+
+$57,500 for the rest of the the transformers, freight, materials, Windstream internet connection, labor and misc unforeseen expenses that may come up. PingMine fires up July 1st
+
+Break down 6-19-19
+$19,000 balance of transformers w frt
+$7,000 fiberless to compete network install
+$???? Electriacian to wire in the network
+$1,750 L21 power supplies
+$15,000 feeder cable and other misc supplies. 
+$42,500 IGS deposit on hold
+
+Update July 24th
+$30k check and $12k cash from Ping July 7th
+$18k went to the balance and transportation of the transformers. We still have 4 transformers we paid for to move here from St Louis
+$7k Fiberless for engineering, install and relocation. Don is in town and not leaving until relocation is completed. 
+$7500 labor Kevin Shawn Don and the electrician 
+$1700 power supplies L21
+Total PingMine financing so far $318k to date July 24th
+
+July 25th relocation budget
+$25k down payment on 3010 Hiawatha 
+$10,500 PUDs for PingMine Hiawatha and Webster completion. Webster will be corporate office and the pod and data can research development and production facility for the time being. We are already obtaining orders for cans as we speak. 
+$1k for St Louis transformers freight to Dayton
+$3500 Don and fiberless for relocating engineering and build out of 150 miner network at Hiawatha. 120 miners to be pointed at Pings wallet and 30 to BlockChain Gang’s wallet for overhead of the Hiawatha facility. We should be able to scale up to 400 at the Hiawatha facility quickly. None of our step down transformers are needed here so this leaves us with extra step downs, cabling, racks, and some PDUs, for an additional 1.5 MWs to build out worth of equipment after both Hiawatha and Webster are completed. We will just need to purchase miners. 
+$11k for electrian expense, labor and moving expenses. 
+I pointed 5 miner at pings wallet July 24 for my $400 interest only payment on my 50k house loan to Ping.
+
+Market Size
+
+PingMine Completed 
+Certa paid, Spectrum paid and scheduled, office equipment purchased, half of gpu rigs assembled, Racks from payless dist fiber board & materials etc purchased, all materials moved to the facility, paid engineering team and the have arrived today, UDRi team and Vince both working on network, met with Maha IGS to secure rate, met w rep Perales and Coley w Job Ohio and toured the facility. 
+
+Competition and How This Business Is Different
+
+Purchase agreement for
+3010 Hiawatha dr 
+Dayton,Ohio 45414
+Buyer Miller Lite LLC, 
+Seller Dale Asbury&Donnie Rollins
+$288,000.00 
+Includes 24 ft straight truck
+16 month land contract with a balloon payment payoff of $103k or balance due 1-1-2021 
+$10k good faith down payment 7-27-2019
+$15k good faith balance due 7-29-2019
+$10k per month start Sept 1
+Down payment along with all other payments are fully applied to the principal of the loan and are to be deducted from final payoff balance due. 
+Seller pays property back taxes of approximately $10k
+We plan to immediately build out 165 miners with the entire 165 miners pointed at Pings Hiawatha crypto wallet for Hiawatha building payment. We plan to build out additional miners to fully maximize the power availability. An additional 165 miners can be added to the network with minimal development. Additional miners can be and with additional development. Each miner generate on average $2 a day profit at the moment. Total profit revenue per 330 miners is $20k per month in BTC currently. 
+
+Hiawatha move and final build budget 
+$15,000 balance on Hiawatha down payment. 
+$10,500 PDUs. 
+$1000 service wire, whips, wire, plugs etc
+$750 St.Louis transformers freight to Dayton
+$3,500 Fiberless balance due for Don
+$3500 Kevin  July and Aug
+$3500 Shawn July and Aug 
+
+Additional unexpected costs due to relocating 
+$750 for two panels,breakers,wire
+$500 truck registration
+$1000 moving laborers
+ 
+330 miners at Hiawatha is less 1/3 of our network. 
+We still have 900 miners to get up and running. 
+We have an inexpensive plan to accomplish this.
+
+Marketing Plan
+
+
+We get Don working in Hiawatha building 165 miners out.
+We see if we can work a lease on Donnies other building for our office and the use the power to build out 165 miners at his facility on Nordic. 
+We get data cans on the way for Don to build to Hiawatha. We have orders to fill already. 
+
+
+
+
+
+Previous Funding and Future Funding Needs
+
+
+
+Current Team and Required Skillsets
+
+
+
+Business and Revenue Model
+
+2MW MEZZANINE DATA CENTER
+STAGE 1 May 1 upper level  STAGE 2 July 1 lower level 
+Rent: $3,500 per month @ $4.25 per sqft (first/security)
+Power $0.055 per kwh
+
+1 MW containment POD materials x2 (2 PODS)
+qty 100 - metal stud $8.00 each $800.00 
+qty 32 - shelves $100 each $3200.00                                                                                             
+qty 1320 - power cords $3.00 each  $3960                                                                                         
+qty 1320 - patch cables $2.00 each $2640     
+qty 32 - network switches $300 each $9600                                                                                      
+qty 60 - 8'x4' foiled back high density construction/siding foam 1" $ 100 each $600                          
+qty 6 Eaton Powerware or Liebert 480v to 208Y 300kva transformer w/ Breakers & Load centers $2500 each - $15000
+qty 1000 ft spool - 6 awg / 5 wire MC armored electrical cable for PDU whips - $2500 
+qty 500ft spool - 350 kcmil MCM / armored primary voltage feeder cable - $5000
+qty 110 Raptor power outlet PDU's - $16,500
+qty 1 - Misc materials / expenses - $3500
+-----------
+2019 operating budget: $65,000
+Total Materials cost: $63,300
+
+Labor & miners
+qty 360 hours @ $35/hour (3 men/laborers) - $12,600
+qty 1320 S9 miners @ $140 each - $184,800
+
+TOTAL $328,000 
+
+-------
+As of Feb 23rd 2019
+Monthly gross revenue for 1320 S9's: $121,800.00 or (27.6089 BTC)
+Monthly power cost: -$71,833.61
+Net Profit: $51,000.00 per month. 
+
+FINANCING THE MEZZANINE DATA PROJECT 
+$350k 2year term loan to the JV Mezzanine project
+RePayable as 15k per month for 24 months for a total of $360,000
+STAGE ONE DEVELOPMENT 
+We immediately build out data in 500 minor increments. This will take a week to 14 days to complete a 500 miner build. We split the profit after overhead in the form of either cash payment of crypto to the group. 
+Breakdown: $125k cost per each ramp up upgrade
+of 500 miners that generate $625.00 per day in btc profit 
+x 30 days a month is $18,100 profit a month before over head. The complete mezzanine project will take 3 men a total of combined 360 hours to fully complete.
+
+Costs and Economics of the Business
+
+
+
+Plan For Growth and Scale
+
+Business Name:
+Edge Technology Solutions
+
+Owners:
+Kevin Snyder 
+Shawn Grow
+Don D’Avanzo
+
+Contact info:
+Kevin Snyder
+ Kevin@environmine.info  937-580-9550
+Shawn Grow 
+Blockchaindcc@gmail.com  937-603-3263
+Don D’Avanzo
+
+
+Sales pitch:
+The future of data is in processing on site. Conventional stored data on servers is obsolete. The future of data is edge technology. Processing data with high density computing. This company manufactures the equipment needed for the platform of the future to process future data that most do not even know is needed yet.
+
+Edge Tech Solutions:
+THE FUTURE OF DATA NETWORKS
+We manufacture data pod solutions. Mobile data cans deployable on site to the power source. We have 3 cans at this time we plan to purchase and develop first. These are 50 foot ocean containers built in to mobile data centers.
+
+Everyone Needs the Edge
+Our customers are anyone and everyone that use a smart devise of any kind. This technology is needed in order to complete the final mile of the 5G network. This will enable the final mile build out of the fiber ring ton enable the continued development of smart cities and all the technology that comes along with it. A perfect example is the Gem City Shine celebration in the Oregon district in August where 20k people in one area created network carrier over load and no one had access to cell service the entire day.
+
+Business Name:
+Edge Technology Solutions
+
+Owners:
+Kevin Snyder 
+Shawn Grow
+Don D’Avanzo
+
+Contact info:
+Kevin Snyder
+ Kevin@environmine.info  937-580-9550
+Shawn Grow 
+Blockchaindcc@gmail.com  937-603-3263
+Don D’Avanzo
+
+
+Sales pitch:
+The future of data is in processing on site. Conventional stored data on servers is obsolete. The future of data is edge technology. Processing data with high density computing. This company manufactures the equipment needed for the platform of the future to process future data that most do not even know is needed yet.
+
+Edge Tech Solutions:
+THE FUTURE OF DATA NETWORKS
+We manufacture data pod solutions. Mobile data cans deployable on site to the power source. We have 3 cans at this time we plan to purchase and develop first. These are 50 foot ocean containers built in to mobile data centers.
+
+Everyone Needs the Edge
+Our customers are anyone and everyone that use a smart devise of any kind. This technology is needed in order to complete the final mile of the 5G network. This will enable the final mile build out of the fiber ring ton enable the continued development of smart cities and all the technology that comes along with it. A perfect example is the Gem City Shine celebration in the Oregon district in August where 20k people in one area created network carrier over load and no one had access to cell service the entire day.
+
+Customer Commitments:
+We have correspondence from major companies around the globe in need of these types of solutions ready to make a global commitment to start building the edge data infrastructure of the future.
+
+Why EdgeTech?:
+We have no competition in our particular sector however, we do know of 3 companies using this type technology in a different arena. All of these three companies are significantly different. We are a combination of all three.
+
+Total capitol investment:
+Building: 5251 Webster st $320k
+3 Cans from Dr Lang UDRI $47k Operating capital for first yr $133k Total $500k
+
+Operating Budget:
+Profit year one
+We sell each can for $50k a piece
+We building in 40% margin on all production work in the quote to the customers per unit.
+Installing 1400 S9s and completing electrical work per can cost plus 40% Estimated profit per can 100k
+We can build 1 can per month currently.
+Total yearly profit of $1.2 million net
+
+Capital requirement:
+$500k Budget for Edge Tech includes facility and completion of the rest of the BlockChain Gang project PingMine. We have the perfect amount of equipment left over from the HiawathaMine to use the entire 750kva at the EdgeTech Webster facility

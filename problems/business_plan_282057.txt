@@ -1,0 +1,57 @@
+Business Plan For:  
+
+
+Discussion
+
+
+
+Detailed Product Overview
+
+we sell Payment Cards and Test Automation products and services.  The test cards we use are B2 Test Cards certified to work with all modern terminals and approved for use by Visa, MasterCard, Amex, and Discover. We also also sell Payment Probes, Card Virtualization Devices (Multiplexor) as well as Automation Robots for dual interface, NFC, EMV Chip, and Magstripe execution. 
+
+Why This Is Needed In The Marketplace
+
+Current Payment Industry procedures require extensive manual processes which consume human resources capital.  Regression testing and EMV Cardbrand certification are commonly required and can occur several times a year, and must be scheduled against ongoing daily operating practices in addition to planned projects and entreprize wide initiatives.  Such testing can prove to be corky when such activities become constrained pending test validation and the completion of card brands certification.  Manual testing today can average anywhere between 3 to 12 months based upon complexity and volume.   Our test automation software and devices are the solution. 
+
+Current Stage and Progress Thus Far
+
+
+
+Target Market and Users
+
+
+
+Major Challenges
+
+
+
+Market Size
+
+
+
+Competition and How This Business Is Different
+
+
+
+Marketing Plan
+
+
+
+Previous Funding and Future Funding Needs
+
+
+
+Current Team and Required Skillsets
+
+
+
+Business and Revenue Model
+
+
+
+Costs and Economics of the Business
+
+
+
+Plan For Growth and Scale
+

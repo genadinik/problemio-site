@@ -1,0 +1,73 @@
+Business Plan For:  
+
+
+Discussion
+
+
+
+Detailed Product Overview
+
+
+
+Why This Is Needed In The Marketplace
+
+There’s a growing recognition and need for a business to manage information and the associated data
+
+Current Stage and Progress Thus Far
+
+If you go is been in business for several years and is created this your framework for the technical architecture as well as basic operational quality checks and very basic MMM
+
+Target Market and Users
+
+
+
+Major Challenges
+
+The major barrier to entry is excepted‘s in the market and client awareness and comparisons to existing products such as Informatica and IBM
+
+Market Size
+
+In comprehensible
+
+Competition and How This Business Is Different
+
+There are many traditional vendors based on Leisy platforms very few are actually developed using new state-of-the-art technology and able to address large scale projects  with a serverless foot price
+
+Marketing Plan
+
+Jordan here’s the year specifically were think I would like some of your specific insights and Don
+
+Previous Funding and Future Funding Needs
+
+Currently the bigger as a team and a $750,000 investment on sure of the particulars
+
+Current Team and Required Skillsets
+
+The current team is very narrow consisting of Derek Smith as the cofounder and lead developer as well as one additional developer and a partner sales member
+
+Business and Revenue Model
+
+Presently they are subscription subscription-based pricing with the client usually paying a years subscription of front
+
+Costs and Economics of the Business
+
+Specific current cost numbers would be needed from Derek Smith at this point we will address in attachment A the cost for the proposed acceleration efforts
+
+Plan For Growth and Scale
+
+Technical: The primary missing functionality from the current 
+Naveego solution is the implementation of the profiling and a data quality score card. 
+
+Additionally currently the problem product is based on mongo DB which limits its scalability and storage
+
+Organization: The current team is lacking overall expertise in the area of Data Governance Professionals Organization, market strategy, sales strategy and delivery.
+
+Four team members  would be added to cover these areas
+
+Jordan martz – CEO
+Dan Miller – VP sales
+Ira Whiteside – Product strategy, solution delivery, partner management
+Victoria Stasiewicz – Melivery Management, partner liaise
+
+
+

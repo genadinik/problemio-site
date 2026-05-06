@@ -1,0 +1,72 @@
+Business Plan For:  
+
+
+Discussion
+
+
+
+Detailed Product Overview
+
+SpaceX astronaut helmet
+A full size, wearable helmet with 2 functional buttons to release the visor portion to reveal your face. The visor is made out of acrylic and shaped from a custom made mold and than tinted.
+
+The Boring Company Not-A-Flamethrower;
+A flamethrower. The base of the gun will be 3D printed to replicate “The Boring Company’s” not-a-flamethrower and will have built in tubing/hose. Buyers will only need to go out and purchase a common size miniature tank of propane found at most hardware stores and hook it up. 
+
+Why This Is Needed In The Marketplace
+
+
+
+Current Stage and Progress Thus Far
+
+Currently the helmet design is most likely finalized. One is being printed and then put together with all steps necessary to make it production quality. I own hayden3dx.com and .ca and website design will begin in the next week. If the helmet is put together and not ready to be sold it will be used in photo shoots and then the website will go live and will still be ready to accept a purchase. A quick update that is a sure thing will be added (if needed) and any purchases will have the final version with no time delay.
+
+Target Market and Users
+
+My customers will be mostly U.S citizens and in the beginning California, Florida, and Texas will be heavily targeted for paid advertising. This is due to launch locations, SpaceX headquarters, and other factors. Free advertising will be on social media with a focus on the U.S, UK and Canada.
+I will also target Tesla owners and all space enthusiasts.
+
+Generally my customers would be big SpaceX fans and have higher than average income. So far I have noticed the people who have reached out to me asking to buy one when it is complete are all (3) Tesla (directly related to SpaceX) owners
+
+Major Challenges
+
+The biggest challenge for the helmet is molding the acrylic. It’s a delicate procedure and while it doesn’t look hard I have not done it yet. It also doesn’t have much room for error, once the acrylic cools it is unlikely it will be able to be changed again without getting ruined and therefore requires a new sheet of acrylic. To get around this I will be testing a miniature mold with a smaller piece of acrylic.
+
+The flamethrowers biggest challenge is the fact that it’s a flamethrower. International shipping is legal through loopholes but to avoid all the trouble we will follow The Boring Company’s strategy and name it not-a-flamethrower but unlike them we will not include the miniature propane tank which would also greatly help with international shipping.
+
+Market Size
+
+SpaceX is the “fan favorite” in the rocket industry and have a dedicated fan base, mostly in the U.S but also all over the world. This fan base is expected to grow in the near future as well as long term for a variety of reasons, the main one being that they will be the first company to send astronauts to space from American soil for the first time since 2011. This means the helmet will be on full display for everyone to see in action for the first time. Future SpaceX missions are sure to draw more and more attention from the general public, increasing their fan base and therefor my market size.
+
+Competition and How This Business Is Different
+
+Our competition mostly does 3D printed rockets but no one else currently has a SpaceX helmet or The Boring Company’s Not-A-Flamethrower for sale. Some competitors don’t even ship the models painted while Hayden3DX sells everything fully finished including after print clean up, sanding, primer/filler, fully built, painted, polished and more.
+
+Marketing Plan
+
+The majority of SpaceX fans get their news/info/updates through reddit and Elon’s direct twitter feed. Our free advertising will include a campaign called “Starman” with primary focus on reddit and in the background of the most popular space related YouTube channels. Our YouTube advertising will include a segment where the helmet is shown as the main focus and talked about briefly with a link to our website.
+Paid advertising will also be on reddit but with more focus on google and YouTube ads, Twitter, and other space related websites
+
+Previous Funding and Future Funding Needs
+
+
+
+Current Team and Required Skillsets
+
+Right now I am the only person in the business however i may use some sub-contractors. I have a very good product engineer who can design any 3D file (future products), an artist to draw the images necessary to create a 3D file, and I am also looking for a subcontractor to make the acrylic visor.
+
+Required skills include knowledge of 3D design and 3D printers, proper sanding and painting as well as the safety equipment needed for sanding/paining, and acrylic vacuum forming. Future products will include more areas of expertise.
+
+Business and Revenue Model
+
+
+
+Costs and Economics of the Business
+
+
+
+Plan For Growth and Scale
+
+Our plan for growth relies on both; the growing fan base of SpaceX and space in general and our future products being more unique than our competitors. Future products will expand into other markets that are directly related to SpaceX such as The Boring Company (TBC) and Tesla.
+
+Putting the company on a larger scale would be quite simple. Adding 3D printers will greatly reduce the time a product takes to print and eventually a large fleet of printers will allow each printer to have a dedicated product/piece matched with it in order to streamline mass production for multiple products (ex. Our helmet prints in about 10 pieces over 72 hours)The only other thing needed would be sub-contractors or eventually employees for sanding. Sanding is the majority of the time a 3D printed object takes to be finished (ex. Our helmet takes about 20 hours to build after being printed. Over 15 hours of this is sanding.)

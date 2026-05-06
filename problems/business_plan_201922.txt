@@ -1,0 +1,132 @@
+Business Plan For:  CNC Strategic Solutions
+
+
+Discussion
+
+This is a breakdown of what CNC Strategic Solutions would offer as product. 
+Below you will see product cost, projected annual income, future plans and expenses needed. 
+
+Detailed Product Overview
+
+We Offer CNC Applications and & programming to companies who have landed production machining contracts. 
+We offer 3, 4, and 5 Axis programs for CNC mills as well a 2 and 3 axis programs for CNC lathes in addition to live tooling lathes and vertical turning centers. 
+We also off CNC Applications, troubleshooting existing programs, fixture and tooling design and improvement.
+
+Why This Is Needed In The Marketplace
+
+As the need for CNC Machining grows in the United States and world, there’s is a growing market for effective and efficient CNC programs. 
+Production contracts need the most efficient program possible for the highest profit for the company with the contract. 
+
+Current Stage and Progress Thus Far
+
+Developmental stage of the company. 
+
+Target Market and Users
+
+As of November 2016, there are 18,685 machine shops in the United States, and that number is expected to grow alongside demand from the automotive and aerospace industries.
+
+Our services are not limited by any style of machine or size of machine shop. As the profit to expense ratio for our services is so positive to our customers. 
+
+Major Challenges
+
+Major challenges would include lack of ability to provide on location set up and implementation of our product. 
+A fix to this problem would be hiring an additional employee with the skill set to set up our product, on site at the customers facility. 
+What’s needed is an additional seat of the programming software which is MasterCAM 2019
+
+Market Size
+
+There are approximately 18,865 machine shops in the United States. 
+Average of 15 CNC machines per machine shop equates to  282,975 CNC machines in the United States alone. 
+Each machine will take an individual program and require individual set up. 
+The market is huge both nationally and internationally. 
+
+Competition and How This Business Is Different
+
+Competition for offline CNC programming is limited to individual contractors mostly. 
+Individual contractors bid on contracts and typically charge $75 per hour for 3 axis programs, $125 per hour for 4 axis, and $200 per hour for 5 axis programming. 
+
+
+CNC Strategic Solutions will be different because we will offer lifetime maintenance on any program we write.  Offer on site set up and implementation to ensure the highest quality of program in terms of efficiency to help our customer achieve their production demands and goals. 
+
+When setting up a production job, a customer will need special tooling, fixture to hold the raw material securely in place for precision machining to take place, as well as an efficient program. 
+
+We would be a one stop shop for customers to meet their production goals. Instead of hiring a programmer, finding a fixture that will work for part holding, And bringing in a tooling company to design the needed tooling. 
+Our customer can call us, agree on a price, email us a blue print, and let us deliver them a process that will allow them to hit their goals, for a fair price. Offering all 3 services allows us to be considerably cheaper for the customer than if they went out side to 3 separate sources for each phase of the production job.
+
+Marketing Plan
+
+Advertisement will be needed to bring our services to the minds of potential customers. Email flyers, as well as web ads targeted to key words surrounding machining and all manufacturing services will be vital to our success. 
+ Meeting with local companies to build a foundation of trust and platform to showcase our work is also vital.
+
+Previous Funding and Future Funding Needs
+
+We have no previous investors. Everything has been acquired through the personal funds of the founder. 
+
+Future funds needed would be $50,000
+
+The cost of the seat of MasterCAM is the largest expense. 
+It’s a one time expense of approximately $25,000. After that, it’s $1,200 annually for maintenance and tech support as well as the creation of post processors (which customize G Code and M code to the individual machine owned by our customer) 
+The additional funds would go towards expenses of getting the business set up and growing in the on site applications department. I.e. travel, living expenses to allow for full time work etc.
+
+Current Team and Required Skillsets
+
+Founder - Cory Shrewsbury 
+7 years as a CNC Applications Engineer
+Fluent in G code, M code as well as C++ Programming
+3D part and fixture design capabilities
+Secret clearance allows for government contracts 
+3, 4, and 5 Axis programming capabilities as well as a heavy focus in process improvement. 
+
+Key work includes:
+Aerospace product programming for companies such as Space X and Boeing
+Designed and programmed the slide for the Taurus Spectrum 380 ACP firearm for Taurus Firearms (Miami FL)
+
+
+Business and Revenue Model
+
+Standard rate per program:
+
+3 Axis Mill - $900+
+4 Axis Mill - $2,000+
+5 Axis Mill - $4,000+
+
+2 Axis Lathe - $500+
+3 Axis Lathe - $1,000+
+Live Tooling Lathe - $1,700
+
+Vertical Turning Center - $1,100
+
+Fixture Design - $200 per hour
+Tooling Design - $200 per hour
+
+On Site Service - $750 per day
+
+If we secure ONE program per month for each program offered, that’s $11,100 revenue monthly. 
+$133,200 Annual income per ONE employee. 
+
+Securing an investor would allow for an additional employee. 
+
+This employee would generate $195,000 per year in just Applications, not including programming they do which would then refer back to the programming base scale. 
+
+A conservative estimate on just ONE program of each of program offered plus on site applications would generate $328,000 annually for Our company.
+
+Costs and Economics of the Business
+
+Approximately $25,000 ONE time cost for software. 
+
+$1,200 annual for software maintenance and support.
+$2,400 annual for internet and business email/phone. 
+
+Employee pay varies based on skill level and experience. 
+Base salary for on site employee would by $65,000 per year. 
+
+Plan For Growth and Scale
+
+
+5 year plan would be to employ 2 full time headquarters employees, and 3 on site employees. 
+
+Expand in to robotics programming, applications and maintenance. 
+
+Offer CNC Machine Maintenance and trouble shooting
+
+Partner with CNC Machine Manufacturers and offer Sales of CNC Machines. 

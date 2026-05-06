@@ -1,0 +1,46 @@
+
+.triangle_container 
+{
+    width: 25px;
+    height: 25px;
+    position: relative;
+}
+
+
+.triangle_down
+{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 0;
+    height: 0;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-top: 20px solid green;
+    z-index: 0;
+}
+
+.triangle_up
+{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 0;
+    height: 0;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-bottom: 20px solid green;
+    z-index: 0;
+}
+
+.triangle_content
+{  
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 25px;
+    height: 25px;
+    z-index: 1;
+}
+
+

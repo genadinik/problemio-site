@@ -1,0 +1,304 @@
+Business Plan For:  Gut Microbiome Testing & Delivery of Personalized Supplements
+
+
+Discussion
+
+To replicate Viome for the South East Asian market by providing an integrated, full-cycle solution for consumers. This includes:
+• an app for ordering at home test kits & supplements and for consumers to see their test reports/results
+• a back-end testing service for gut microbiome
+• a front-end catalog of supplements which are sold directly to consumers via the app
+The objective is to create a positive feedback loop whereby consumers see the improvement in their gut & overall health by having personalized supplements tailor-made for their unique gut microbiome and therefore continue subscribing for testing & ordering more supplements
+
+Not sure you should be so upfront that you want to clone Viome. That can come later in the competitor section or as a comparator
+
+Detailed Product Overview
+
+to replicate viome for SEA by providing an integrated, full cycle solution for consumers including:
+- an app for ordering at home test kits , supplements and for customers to view their results report
+- a test kit delivered at home to collect stool sample
+- a back end lab service for testing gut microbiome and providing recommendations and analysis
+- a front end catalog of supplements which are sold directly on the app
+
+Why This Is Needed In The Marketplace
+
+there are alot of supplements in the market but no quantitative method for determining how the supplements are improving one's health. only qualitative / anecdotal indicators 
+
+there are also alot of gut microbe testing services internationally but none so far in TH 
+
+the test providers also mostly just make dietary or lifestyle recommendations but only 1-2 actually also sell supplements
+
+could become a solution by providing a full integrated service
+
+
+
+in general people are also becoming more health conscious and are actively seeking innovative solutions to improve their overall health
+
+sequencing has become affordable which makes it possible to provide a cost effective service at scale
+
+thailand is already a big market for probiotic consumption and this service aims to capitalize on this by creating a positive feedback loop
+
+each person's gut microbiome is unique so recommendations and interventions with supplements should also be personalized
+
+people also prefer to get themselves tested in the comfort of their own home & are comfortable ordering products online using their mobile phone
+
+
+
+providing preventive measures to help reduce risk of disease in the future
+
+country has an ageing population with increased prevelance of chronic and non-communicable diseases
+
+Current Stage and Progress Thus Far
+
+we have currently:
+- prospective private investors who are very interested in the concept but we need to share the financials with them first before they commit 
+- have a supplements provider but need details of their products that they have on hand 
+- BIAB at R&D scale 
+- potential app developer, although if we tech transfer an existing testing service we can use their existing platform
+
+what we need: 
+- probiotics supplier, ideally BIAB 
+- lab for gut microbiome testing either setup our own or tech transfer existing service 
+- kit manufacturer 
+- nutrionist or doctor 
+
+
+
+
+Target Market and Users
+
+people with disposable income that are willing to spend upwards of 3000 baht per on their health
+
+middle to upper middle class
+income over 35000/month 
+age from 25+
+both male and female 
+any nationality 
+
+
+early adopters may be people who are 
+regular gym goers 
+follow diets e.g. vegans , keto 
+biohackers
+already taking supplements
+
+start with CNA's existing customer database of supplement buyers 
+
+Major Challenges
+
+setting up a testing lab:
+do we set up our own lab from scratch or can we expedite the process by contacting one of the existing testing services and discussing a possible tech transfer of their testing lab set up to thailand? unpack pros v cons of both options...
+
+are there any regulatory hurdles for at home testing ? 
+
+are there any regulatory hurdles for setting up a testing lab
+
+finding someone/ expert who can interpret gut test results and make the right supplement recommendations
+
+which method of gut microbiome testing to use?
+
+coming up with the right pricing strategy that covers the cost of the test kit, logistics, performing the testing and the supplements.
+
+for this we require the exact cost breakdown of each component
+
+need access to a gut micrbiome database for asian population as a reference for trends and indications i.e. what is considered a healthy gut?
+
+data privacy concerns. how to securely store people's private medical/health related data
+
+designing an app with an easy to use interface that visually presents data that captures the consumer's attention and lets them understand the data easily
+
+putting together all the components of the test kit 
+
+partnering with the right logistics partner for kits delivery and pickup
+
+Market Size
+
+according to fortune business insights the SEA dietary supplements market is set to reach 10.60 billion USD by 2026 with a CAGR OF 5.60%
+
+
+
+as of 2019 online retail still had the smallest market share in terms of distribution channels with super markets having the largest at 62% i.e. room for growth to sell online
+
+according to statista the revenue for the vitamins and minerals market in thailand for 2020 was 88 million usd
+
+Asia pacific is projected to be the fastest growing region in the probiotic market according to marketsandmarkets
+
+
+
+current TH population is approx 70M 
+with 47% of the population between 25-54 years old
+median age is 39
+
+avg income per household in bangkok is only 40000 per month
+
+according to scb data, income levels in TH have increased overall. In 2020, proportion of working population earning higher than 35,000 per month rose to 11%
+
+thailand's labor force as of aug 2020 is 38M, which means our market size is = 4.18M 
+
+Competition and How This Business Is Different
+
+Other alternatives:
+1. Metabologenomics: https://metagen.co.jp/en/service/gdp.html
+a. Provides analysis of gut microbiota and metabolites
+2. https://neovos.com/neogut/
+a. Analyze key gut biomarker called short-chain fatty acids
+3. https://www.microba.com/
+a. Metagenomic sequencing
+4. https://atlasbiomed.com/uk/microbiome/results
+a. Can even just build from their existing platform and just integrate the supplements ordering part
+b. https://www.nutraingredients-asia.com/Article/2020/11/25/Home-based-microbiome-testing-Atlas-Biomed-launches-personalised-nutrition-service-in-Japan already entered the Japanese market, so can partner for Thailand?
+5. https://www.innerbody.com/home-health-tests/microbiome-testing#why-you-should-trust-us  (a comparison of different test services)
+6. https://www.biohmhealth.com/collections/gut-testing
+a. Similar to Viome
+7. https://www.smartdna.com.au/
+a. Very thorough suite of tests including links to cardiac disease, allergies from histamine production, and communication between the gut-brain
+8. https://sungenomics.com/products/flore-precision-probiotics
+a. Personalized probiotics based on sequencing results
+9. https://bugspeaks.com/BugSpeaks
+a. Located in India
+
+Bio+Me launched in singapore as first gut microbiome test in SEA
+retail price of 229 sgd
+provides diet & lifestyle recommendations but NO supplements
+doesn't seem like they have a subscription model
+they have an asian microbe library 
+
+seems like most competitors only have a website not an app
+
+most only provide results and at most diet or lifestyle recommendations. ONLY Viome and Biohm also sell supplements. Viome is personalized what they term "precision supplements" but Biohm is generic probiotics
+
+Marketing Plan
+
+Monthly subscription which includes supplements for 1 month + testing at defined time intervals e.g. every 3-4 months
+
+1 time test option should be available too
+
+referral discounts
+
+early bird/launch discount for first 100 tests
+
+use influencers as part of the launch campaign: athlete or celebrity with a reputation for being health conscious
+
+create an app as well as a website 
+
+supplements will be tailor made based on test results
+
+Previous Funding and Future Funding Needs
+
+
+
+Current Team and Required Skillsets
+
+Austrianova & Rahul
+• Rahul will lead the set-up & day-to-day management of the new company, still dedicating majority of his time to Austrianova Thailand but giving some of his time to the new company. Maybe 80-20 or 70-30? Most of the work overlaps and will eventually lead to long-term benefit for Austrianova
+• Is the scientific/ R&D arm of the company responsible for keeping up with all the latest innovation and trends in the supplements/probiotic market
+o Focus on the link between microbiome & vitamin metabolism
+• Coordinate all testing
+o Find the right testing service providers
+o Agree partnership with testing service providers
+o Coordinate set-up of testing service in Thailand, if required
+o Oversee testing of patient samples
+• Long-term Austrianova can be the supplier of BIAB probiotic supplements
+CNA Capital
+• Capital investment?
+• Provide all vitamin supplements from their existing product catalog
+• Lead the sales & marketing
+• Coordinate the development of the app
+Private Investors e.g. Nithi & Santi
+• Capital investment
+• Determine if just silent investors or also involved in operations
+
+we may also need a nutritionist or doctor on board who provides the nutrition advice and makes sense of the gut micrbiome data
+
+may also require a data scientist/ bioinfomatician to analyze micrbiome profiles
+
+in house IT team to maintain database of consumer reports and ensure app is running smoothly
+
+outsource:
+app development
+marketing
+
+
+lab techs to perform testing 
+
+Business and Revenue Model
+
+viome pricing:
+1 time test= $119
+annual subscription = $59.95/ month includes 30 days supplements + gut health test every 4 months 
+
+biohm pricing
+1 time gut test with report= $129.99
+1 time gut test with live doc consultation= $149.99
+supplements sold separately e.g. 1x 30 days of probiotics= $44.99
+
+Atlas pricing:
+1 time gut test for 119.20 pounds
+
+use competitor's pricing as reference to set up thb pricing for 1 time test + monthly subscription model 
+
+bio+me pricing:
+229 sgd standard price for 1 test 
+
+can also consider referral model 
+
+can also upsell consultation via app e.g. live video call or chat
+
+Costs and Economics of the Business
+
+based on Bio+Me (SG) pricing at 229 sgd/ approx 5000 thb they are covering the cost of the kit , logistics,  testing , and analysis + report generation in this price with a profit margin too!  personally I think this price maybe to high for the TH market
+
+
+
+if you buy a pack of a single type of supplement in the supermarket right now e.g probiotics it typically cost 800- 1000 baht for 1 month dose
+
+test will be done quarterly so we want the cost of each time the test is done to be divided across the 12 month subscription , so that the price we charge each month is the same 
+
+I think the psychological price ceiling is around 3000/ month so that it is roughly equivalent to a monthly gym membership or roughly half the cost of a single trip to the hospital. will help with marketing the preventive angle 
+
+aim for supplements cost = 1000
+               testing( including kit) logistics and report= 1000
+               profit = 1000
+
+has to be a volume business so monthly acquisition target will be very dependent upon testing capacity
+
+what is a realistic 1st month target? 
+how to ramp up testing = automation
+
+cost with CNA:
+what working model do we follow for the new entity to get supplements from CNA? are they investing with their supplements rather than capital?
+
+cost for setting up the test lab:
+1. license fee if we tech transfer from abroad 
+2. rent/ buy land 
+3. construction 
+4. equipment
+5. personnel 
+
+cost of the test kit
+
+cost of running a single test:
+reagents
+labor including for testing analysis and report generation
+equipment 
+consumables
+
+
+cost for designing the app?
+
+Plan For Growth and Scale
+
+leverage CNA'S existing database of customers and market to them first
+
+incentivize early adopters to refer product to their network
+
+marketing using influencer/ celebrity
+
+partnership with hospitals, functional medicine clinics, gyms
+
+testimony from experts e.g. doctors or nutritionists
+
+assumption is that supply of supplements wont be an issue so rate limiting maybe number of tests the lab can perform per day
+
+combination of offline and online marketing e.g. talks at seminars + webinars 
+
+strong logistics network to deliver and pick up kits. partnership with lalamove? ravi is country manager

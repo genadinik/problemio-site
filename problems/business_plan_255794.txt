@@ -1,0 +1,75 @@
+Business Plan For:  
+
+
+Discussion
+
+
+
+Detailed Product Overview
+
+GTT Tech Software Systems creates fully customized websites and web-based applications. We will work with clients to bring their vision from a great idea to a fully functioning website or web-based application, with well defined and tangible milestones to gauge progress and allow for input and refinement along the way.  We do all of this with a budget-friendly attitude. We will turn ideas into fully-functioning applications and can do it within whatever budgeting constraints the client has to work with.
+
+Why This Is Needed In The Marketplace
+
+GTT Tech Software Systems brings a fresh outlook to the custom software market in Erie, PA through my experience with data analytics.  We provide our customers with new ways to leverage their data for creating and maximizing revenue streams.  In addition I plan on creating this business much in the same way that software is developed by utilizing a database of reusable code that can be used on every contract we complete which will decrease turnaround time and increase the number of contracts we can complete.
+
+Current Stage and Progress Thus Far
+
+GTT Tech Software Systems is currently in the startup stage as we only officially launched in August of 2020. We are currently seeking funding for startup costs and the first year's operating revenue. Currently the venture has one client signed on for the creation of an ecommerce website.
+
+Target Market and Users
+
+Our target market is small businesses and other startups who need a new website or application developed to launch a new company or replace an existing website or application. We will be targeting such small businesses in the areas of Erie and Crawford counties in Pensylvania.
+
+Major Challenges
+
+Our major challenges starting up will be our lack of brand recognition and booking new clients without a large portfolio of finished projects.
+
+Market Size
+
+The size of the small business market in Erie county is rather expansive with over 20,000 small businesses. Once you add Crawford county as an additional market base that number grows to over 27,500 according to the Pennsylvania Small Business Development Centers.
+
+Competition and How This Business Is Different
+
+I believe that GTT Tech Software Systems is different from our competitors in that we are small and agile and able to adapt to the needs of our customers easily. We also bring expertise in data analytics that is lacking in Erie's other web development firms. Furthermore the business will be operated using many of the same concepts used to create software, utilizing a database of proven code to be reused on different similar contracts as well as the use of inexpensive freelance developers based overseas to provide lower prices and faster turnaround than our competitors.
+
+Marketing Plan
+
+To start out our main focus will be Facebook and Google ads driving traffic to gtttechswsystems.com. Our budget will be approximately $600 a month on Google which will generate between 80 and 150 clicks on our website. This should realistically result in three to five contracts signed per month, resulting in $2,500 to $5,000 per month in revenue. Additionally we will advertise on Facebook, with a monthly budget of about $100 generating approximately 80 link clicks, ultimately bringing in another $1,500 to $3,000 every month.
+
+Previous Funding and Future Funding Needs
+
+Currently the venture has been funded primarily through my own contributions from my personal finances gained through my employment. In the near term I need funding primarily to get my Google ads campaign going and to generate some knowledge and awareness of the business.  In the long term the business should be able to turn a profit very early on once some revenue is being generated and contracts are being signed. Once that starts to happen we will be able to cover all marketing costs required.  The business really only needs funding to get off the ground and get going. The business is seeking funding to cover startup costs and operating revenue for the first year.
+
+Current Team and Required Skillsets
+
+The team comprises solely of myself as lead developer at the time with outsourcing using freelance developers as needed. My skills are focused on leveraging the Microsoft .NET environment for the creation and implementation of websites and web-based applications.  In the future the plan is to hire a team of two to five developers skilled in various website and web application frameworks in order to provide a varied selection of options for implementation to our clients. In addition we will be looking to hire a sales staff of one or two people committed solely to generating new business.  Once the business has reached this stage we will open an office location in the Erie, PA area.
+
+Business and Revenue Model
+
+The business will operate primarily on the production model in that we will provide the service of developing websites and web applications to other businesses and people looking to start a business. This service will be billed at $40 per hour with a typical website requiring around 10 billable hours resulting in $400 in revenue.  Upsells such as CRM features and payment portal customizations will be offered in order to maximize the amount of revenue per client.  Revenue will be generated more quickly with a fast turn-around after the first few clients are signed since we will be able to take advantage of reusable code. Web-based applications will generate the most revenue for the business because they can require between 20 and 100 hours of billable development generating upwards of 4 or 5 thousand dollars of revenue for initial development alone.  Additionally, applications need to be constantly updated with new features to remain viable which will generate ongoing revenue for the company.  Finally, an additional revenue stream will be the ongoing hosting costs for the websites and applications that we develop. We will use Microsoft Azure for all hosting needs, and can typically price these services with a 50% markup, providing an ongoing passive revenue stream for the company which only grows with each new client signed.
+
+Costs and Economics of the Business
+
+The foreseen startup costs are as follows:
+
+Registering the business:  $250
+Website development:  $250
+Equipment:  $1,000
+Contract development: $250
+Misc. and unforeseen expenses: $1,000
+Total: ~$4,000
+
+Ongoing business expenses (monthly):
+
+Advertising: $750
+Salary of owner: $2,000
+Insurance: $250
+Hosting for company website: $100
+Total: $3,100
+
+We are currently seeking funding to adequately cover all startup costs and operating costs for the first year of operation in the amount of $40,000
+
+Plan For Growth and Scale
+
+In order to grow the business once profitability has been obtained we will be hiring a small team of in-house developers in order to offer development on platforms other than the Microsoft .NET framework as well as adding the ability to handle more contracts.  In addition we plan on acquiring a full-time sales team which will enable us to expand our target market beyond the immediate Erie, PA area. This phase of growing the company is planned to begin after one year of actively signing contracts has been achieved, approximately in September of 2021.  At that time we will open a small office in the Erie, PA area.

@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /auth/
+Disallow: /poverty/
+Disallow: /utils/
+Disallow: /fonts/
+Disallow: /geek/
+Disallow: /problems/

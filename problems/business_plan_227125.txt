@@ -1,0 +1,250 @@
+Business Plan For:  Cloud Solutions Provision
+
+
+Discussion
+
+The software market is rapidly moving from;
+1. On premise solutions to cloud based solutions
+2. ERP as a whole to Software as a Service targeting specific needs of organisations and not taking the whole system approach.
+3. Off the shelf accounting packages to specific applications in Software as a service similar to point 2.
+
+Detailed Product Overview
+
+Supply
+Develop
+Customise 
+Implement 
+Train/Up skill
+Support;
+Cloud based Software Solutions
+
+Why This Is Needed In The Marketplace
+
+Supply; 
+1. current major cloud solution providers are working through limited resellers and distributors hence being in this space gives rise to be able to supply to traditional markets that are seeking to move.
+2. Developing markets are still predominantly on premise  based solutions and will seek to shift to cloud service, the entity must be well positioned to take advantage of this shift.
+Develop; specific application development to suit specific environments for clients based on the vertical or horizontal market mixes.
+Customise; configure existing solutions to suit/meet client operational requirements without supplying additional functionality 
+Implement; Setup of ‘supplied; developed/customised’ software
+Train/Up Skill; end user training/upskill client base or new clients on the efficient use of their software
+Support; value adding monthly tasks presented in 3 options.
+Cloud based Software Solutions
+
+Current Stage and Progress Thus Far
+
+Current Stage;
+1. Microsoft CSP Indirect Solutions Provider Signed.
+2. MS Certifications across Product spectrum.
+3. Pipeline Build Up
+4. Vertical Industry Problem Identification 
+5. Upskill/Support Package design and build
+
+Progress;
+1. Action pack signed, renew action June 2020; Silver Solutions provider targeted for 18 months, June 2021; Gold targeted for 30 months. June 2022
+2. MS Certifications 
+2.1 MS Dynamics 365 Functional Consultant Associate target  October 2020 ( 10 exams)
+2.1.1. MB 900 Ms Dynamics 365 Fundamentals January 2020
+2.1.2 MB 300 MS Dynamics 365 Core Finance and Operations February 2020
+2.1.3 MB 310 MS Dynamics 365 Finance February 2020
+2.1.4 MB 330 MS Dynamics 365 SCM Management March 2020
+2.1.5 MB 320 MS Dynamics 365 SCM Manufacturing March 2020
+2.1.6 MB 210 MS 365 for Sales April 2020
+2.1.7 MB 220 MS Dynamics 365 Marketing April 2020
+2.1.8  MB 240 MS Dynamics 365 Field Service May 2020
+2.1.9. PL  900  Power Platform Fundamentals May 2020
+2.1.10  MB 200 Power Platform + Dynamics 365 Core May 2020. 
+2.1.11 MB 400 Power Apps + Dynamics 365 Developer June 2020
+2.1.12 MB 600 MS Power Apps + Dynamics 365 Solution Architect July 2020
+2.1.13 MB 700 MS Dynamics 365 Finance and Operations Apps Solutions Architect July 2020
+
+2.2 MS 365 Enterprise Administrator Expert Target October 2020 (10 exams)
+2.2.1 MS 900 MS 365 Fundamentals January 2020
+2.2.2 MD 100 Windows 10 February 2020
+2.2.3 MD 101 Managing Modern Desktops February 2020
+2.2.4 MS 200 Planning and Configuring a messaging platform March 2020
+2.2.5 MS 201 Implementing a Hybrid and Secure Messaging platform March 2020
+2.2.6 MS 300 Deploying MS 365 Teamwork April 2020
+2.2.7 MS 301 Deploying Sharepoint Server Hybrid April 2020
+2.2.8 MS 500 Microsoft 365 Security Administration May 2020
+2.2.9 MS 700 Managing Microsoft Teams May 2020
+2.2.10 MS 600 Building Applications and solutions with MS 365 Core Services May 2020
+2.2.11 MS100 MS 365 Identity and Services June 2020
+2.2.12 MS 101 MS 365 Mobility and Security July 2020
+
+2.3 Azure Solutions Architect June 2021
+2.3.1 AZ 900 Microsoft Azure Fundamentals May 2020
+2.3.2 DP 100 Designing and Implementing a data Science Solution on Azure November 2020
+2.3.3 DP 200 Implementing an Azure Data Solution December 2020 
+2.3.4 DP 201 Designing an Azure Data Solution January 2020
+2.3.5 AI 100 Designing and Implementing an Azure AI Solution January 2021
+2.3.6 AZ 300 Microsoft Azure Architect Technologies February 2021
+2.3.7 AZ 301 MS Azure Architect Design March 2021
+
+2.4 Azure DevOps Engineer expert June 2022
+2.4.1 AZ 103 Microsoft Azure Administrator January 2021
+2.4.2 AZ 203 Developing Solutions for Microsoft Azure February 2021
+2.4.3 AZ 500 MS Azure Security Technologies March 2021
+2.4.4 AZ 400 MS Azure Dev Ops Solutions April 2021
+
+2.5. Specialities
+2.5.1 AZ120 Planning and Administering MS Azure for SAP 
+workloads
+
+3. Pipeline Build 
+3.1 Government 
+3.1.1 FET Colleges/Educational Institutions
+3.1.2 National Government Departments
+3.1.2.1.1
+3.1.2.2National Government Entities
+3.1.2.2.1
+3.1.3 Provincial Government Departments
+3.1.3.1.1
+3.1.3.2 Provincial Government Entities
+3.1.3.2.1
+3.1.4 Local Government Departments
+3.1.4.1 Metropolitan Municipalities 
+3.1.4.1.1
+3.1.4.2 District Municipalities
+3.1.4.2.1
+3.1.4.3 Local Municipalities
+3.1.4.4 Local Government Entities
+
+Current Stage;
+1. Microsoft CSP Indirect Solutions Provider Signed.
+2. MS Certifications across Product spectrum.
+3. Pipeline Build Up
+4. Vertical Industry Problem Identification 
+5. Upskill/Support Package design and build
+
+Progress;
+1. Action pack signed, renew action July 2020; Silver Solutions provider targeted for 18 months, June 2021; Gold targeted for 30 months. June 2022
+2. MS Certifications 
+2.1 MS Dynamics 365 Functional Consultant Associate target  October 2020 ( 10 exams)
+2.1.1
+2.1.2
+2.1.3
+2.1.4
+2.1.5
+2.1.6
+2.1.7
+2.1.8
+2.1.9
+2.1.10
+2.2 MS 365 Enterprise Administrator Expert Target October 2020 (10 exams)
+2.2.1
+2.2.2
+2.2.3
+2.2.4
+2.2.5
+2.2.6
+2.2.7
+2.2.8
+2.2.9
+2.2.10
+2.3 Azure Solutions Architect June 2021
+2.3.1
+2.3.2
+2.3.3
+2.3.4
+2.3.5
+2.3.6
+2.3.7
+
+2.4 Azure DevOps Engineer expert June 2022
+2.4.1
+2.4.2
+2.4.3
+2.4.4
+2.4.5
+2.4.6
+2.4.7
+
+3. Pipeline Build 
+3.1 Government 
+3.1.1 FET Colleges/Educational Institutions
+3.1.2 National Government Departments
+3.1.2.1.1
+3.1.2.2National Government Entities
+3.1.2.2.1
+3.1.3 Provincial Government Departments
+3.1.3.1.1
+3.1.3.2 Provincial Government Entities
+3.1.3.2.1
+3.1.4 Local Government Departments
+3.1.4.1 Metropolitan Municipalities 
+3.1.4.1.1
+3.1.4.2 District Municipalities
+3.1.4.2.1
+3.1.4.3 Local Municipalities
+3.1.4.4 Local Government Entities
+3.2 NGO,s
+3.3 Professional Services Firms
+
+4. Vertical Industry Problem Identification
+4.1 Government 
+4.2 NGO
+4.3 Professional Services Firms
+
+5. Upskill/Support Package Design and Build
+
+
+Target Market and Users
+
+3. Pipeline Build 
+3.1 Government 
+3.1.1 FET Colleges/Educational Institutions(50 In South Africa)
+3.1.2 National Government Departments
+3.1.2.1.1
+3.1.2.2National Government Entities
+3.1.2.2.1 Constitutional Entities (11)
+3.1.2.2.2 Public/State Owned Entities (165)
+3.1.2.2.3 SETA’s (21)
+3.1.2.2.4 Galleries, Museums and Theatres (19)
+3.1.3 Provincial Government Departments
+3.1.3.1.1
+3.1.3.2 Provincial Government Entities(75)
+3.1.3.2.1
+3.1.4 Local Government Departments
+3.1.4.1 Metropolitan Municipalities (8)
+3.1.4.1.1
+3.1.4.2 District Municipalities(44)
+3.1.4.2.1
+3.1.4.3 Local Municipalities ( 
+3.1.4.4 Local Government Entities
+3.2 NGO,s
+3.3 Professional Services Firms
+
+Major Challenges
+
+
+
+Market Size
+
+
+
+Competition and How This Business Is Different
+
+
+
+Marketing Plan
+
+
+
+Previous Funding and Future Funding Needs
+
+
+
+Current Team and Required Skillsets
+
+
+
+Business and Revenue Model
+
+
+
+Costs and Economics of the Business
+
+
+
+Plan For Growth and Scale
+

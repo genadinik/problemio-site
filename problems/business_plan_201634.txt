@@ -1,0 +1,283 @@
+Business Plan For:  PingGang Mine
+
+
+Discussion
+
+The Ping GangMine 1 & 3/4 MW Litecoin Mine 
+April 15
+Budget
+$170k Equipment
+$50k Operating Capitol 
+Budget Breakdown
+$20k Certa facility deposit
+$3,500 May 1st lease
+$3k Trucking
+$3,500 labor 
+$1,500 travel expense to NY
+$2k attorney fees
+$2,500 UDRI 
+$36,000 total
+
+$14,000 BCG operating budget
+
+Detailed Product Overview
+
+Construction budget Week 1
+May 1st 
+$40k 
+Budget breakdown
+$20k Fiberless team installation of 250 units
+$20k labor, materials, travel, continued development 
+
+May 8 Budget Week 2 
+$25k
+Breakdown
+$15k Fiberless
+$10k operating capital, continued business dev 
+At the end of week 2 stage of construction we will be making $5300 a week in profit pointed at the PingGang wallet. 
+
+May 15 Budget 
+$25k same as above thru week 8 until completion of Ping GangMine 
+
+May 22 Thru June 30th 
+25k each week until project completion. 
+
+July 1st revenue generated from The Ping GangMine is approximately 80k profit per month.
+
+Why This Is Needed In The Marketplace
+
+The Ping Gang Litecoin Data Center does not only generate revenue for profit processing litecoin transaction, but also enables UDRI to get started building the GangMine platform along with the ability for UDRI to develop our patentable load shape manager. This is what is known as a high density computing algorithm network. The future of data centers. We will have one operating. It is a very big deal in the tech world.
+
+Current Stage and Progress Thus Far
+
+Updated budget
+$20,500 Certa May,June,July plus 10k deposit
+$17,000 Fiberless Engineering
+$12,600 Fiberless labor
+$10,000 UDRI development 
+$2,500  PJ Conboy. Legal
+$34,000 second quarter operating budget
+$63,300 material list 
+$159,900 total 
+
+$176,000 Equipment/Labor/Transportation PAID
+$159,000 Finish network install & buildout 
+$335,900 total JP funding 
+
+ROI currently bouncing between 8 to 11 months
+
+Target Market and Users
+
+UPDATE
+We would like to offer Wall $320k for the Webster spot. 
+This gives us 3/4 of a megawatt of power which is exactly what we need to build out and power the rest of the PingMine equipment. This also provides us a spot to build and development data cans while also giving us a corporate office for Shawn and I to work out of. The purchase of the building is budgeted in the EdgeTech business plan. PingMine will require minimal additional funds to get up and running. Less than $50k depending on permitting, power deposit, labor, and engineering.
+
+Major Challenges
+
+Updated budget 
+$13,500 to complete the Hiawatha Ping Mine installation
+Breakdown
+$1200 for gutter installation 
+$1650 for PDUs from Toledo reimbursing Don
+$3k rent
+$2500 last months rent plus Shawn reimbursing Kevin
+$3k Balance on Vegas PDUs to Ben Fiberless
+$500 frt on Stl PDUs 
+$1100 insurance 
+Total $12,950.00
+
+ In addition we need deposit money or IGS to secure our rate. They have a number of $16k but I feel like I can get that reduced.
+
+Market Size
+
+Container plus delivery
+1- $3,500   Total $3,500
+
+Can Fabrication Labor
+Plasma cut holes for fans cords cables etc. Mount panels conduit etc. Prepare the can to be built out by the engineering team. 
+$1,000        Total $1,000
+
+Fans 
+Fixed material cost 
+18- $50      Total $900
+
+Shelving 
+Fixed material cost 
+6- $542     Total $3,252
+
+PDU's 
+Approximate material costs of 
+Smart PDUs for powering and monitoring the load shape power consumption and energy usage 
+36- $1000-$1500   Total $36,000-$54,000
+
+Filter traps
+Fixed materials costs needed for the filters
+9- $200      Total $1,800
+
+Filters
+Fixed material cost
+19- $22       Total $414
+
+Slab & trenching
+Land grate cement pad poured if needed 
+1- $3,750      Total $3,750
+
+Electrical
+Approximate budget for all electrical infrastructure. 
+Materials needed for infrastructure inside the can to power the network. Bus bar, step down transformers, electrical panels, various cables and wiring etc needed. 
+Electrian labor with team. 
+1- $25,000  Total $25,000
+
+Plumbing 
+Approximate budget to design the system needed to control the atmosphere inside the data can. 
+The water cooling system fabrication and installation needed to control the humidity and atmosphere in the data can. 
+1- $15,000  Total $15,000
+
+Permitting
+1- $0
+
+Air conditioning 
+Approximate materials and installation of air conditioner to control moisture in the data can. 
+1- $3,400    Total $3,400
+
+Lighting 
+Materials and installation 
+Both inside and outside the container once installed. 
+1- $1,000     Total $1,000
+
+Controls
+Approximate budget to create the system needed to control and monitor the network. 
+Network controls & connections needed to control and monitor the power for the network, the fiber connection network while allowing full automation to be controlled from a remote location. 
+1- $15,000   Total $15,000
+
+Awning and roof
+Fixed material costs plus installation 
+1- $1,500      Total $1,500
+
+Security 
+Network security platform 
+Fixed material cost includes IT tech for installation 
+1- $2,000      Total $2,000
+
+S9 miners
+Approximate hardware material cost
+432- $225-$300    Total $97,200-$129,600
+
+Cables, plugs, power cords 
+Approximate material costs. 
+for 432 miners at least $5.00 a piece for these
+$2,500.          Total $2,500
+
+24 Port switches 
+Fixed material cost
+18- $150        Total $2,700
+
+24 Port managed switch
+Fixed material cost 
+1- $1,000        Total $1,000
+
+Labor & unexpected miscellaneous materials that may be needed for project completion. 
+$10,000          Total $10,000
+
+Total Estimate
+$226,916-$277,316
+
+Competition and How This Business Is Different
+
+We have 89 G2s that make $1.31 per day currently
+We fire up 89 G2s at Hiawatha. 45k per year profit
+1 G2 has 22TH and uses 1200w 
+This leaves power for roughly 300 more miners. 
+Hiawatha running at full capacity w $0.053 per kilowatt can make a substantial amount of profit. 
+
+Marketing Plan
+
+
+
+Previous Funding and Future Funding Needs
+
+
+
+Current Team and Required Skillsets
+
+
+
+Business and Revenue Model
+
+
+
+Costs and Economics of the Business
+
+PingMine
+Week of Sept 23rd schedule 
+$13,500 needed 
+1-Register the truck so we can get back to work
+2-Build out and install the 200 GPU units 
+3-travel to NC Oct 1st to sign power agreement
+4-sign power rate agreement w IGS, Constellation or Pings guy
+5-funding for EnvironMine and the cans. 
+
+
+Plan For Growth and Scale
+
+Ping Mine Financing 
+$6k NY move expense
+$170k NY data equipment 
+$50k May 7 week 1 development expense 
+$226k Total financed as of May 7
+
+To Date May 14 p&l
+$170,000 equipment purchase
+$1,600 trucking
+$5,000 NY expenses: fuel,hotel,labor etc.
+$13,500 Certa rent + deposit 
+$8,500 Engineering deposit
+$4,000 worldwide: racks,fans,cords,fiber boards
+$2,000 office computer Quick books office supplies 
+$2,000 PJ Conboy Legal
+$2,500 move in, GPU assembly, miner network labor 
+Total $209,100.
+
+$50k May 15 funding 
+
+May 15th $50k budget breakdown
+$8500 engineer balance paid
+$7500 Mendelson for pod materials
+$3500 june rent
+$7500 3 data pods labor plus some menards materials
+$4500 racks and materials from payless dist center
+$2500 amazon for electronic equipment 
+$3400 Power Solutions for transformer certifications
+$1700 UDRI labor
+$10,000 down on transformers w balance of $17k left
+
+
+June 12th
+$276 total funding from Ping to date plus
+Funding still needed 100k w $42,500 returned Dec 2019
+$42,500 IGS power deposit due Friday June 15 to ensure our rate takes effect July 1st
+
+$57,500 for the rest of the the transformers, freight, materials, Windstream internet connection, labor and misc unforeseen expenses that may come up. PingMine fires up July 1st
+
+Break down 6-19-19
+$19,000 balance of transformers w frt
+$7,000 fiberless to compete network install
+$???? Electriacian to wire in the network
+$1,750 L21 power supplies
+$15,000 feeder cable and other misc supplies. 
+$42,500 IGS deposit on hold
+
+Update July 24th
+$30k check and $12k cash from Ping July 7th
+$18k went to the balance and transportation of the transformers. We still have 4 transformers we paid for to move here from St Louis
+$7k Fiberless for engineering, install and relocation. Don is in town and not leaving until relocation is completed. 
+$7500 labor Kevin Shawn Don and the electrician 
+$1700 power supplies L21
+Total PingMine financing so far $318k to date July 24th
+
+$10k 7-27-19 down payment on Hiawatha 
+$3500 8-5-19 from desk for Don payment
+$15k 8-15-19 for Hiawatha build plus PDUs 
+
+Total to date $336,500 PingMine
+$10k down towards Hiawatha purchase

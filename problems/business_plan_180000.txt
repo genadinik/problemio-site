@@ -1,0 +1,108 @@
+Business Plan For:  
+
+
+Discussion
+
+
+
+Detailed Product Overview
+
+
+
+Why This Is Needed In The Marketplace
+
+
+
+Current Stage and Progress Thus Far
+
+
+
+Target Market and Users
+
+
+
+Major Challenges
+
+Acquiring funding for development resources. The concept of products have been successfully developed another partnership, And have already been proven viable  and profitable
+
+Market Size
+
+Incomprehensible
+
+Competition and How This Business Is Different
+
+The entire product architecture is driven from a business focus or answering business questions in linking to necessary  technical data for Explanation
+
+Marketing Plan
+
+Marketing Vision
+
+Is my experience and observations I believe that most businesses could care less about MDM, you're actually interested in getting specific answers to business questions in a consistent way. 
+
+In terms of the IT industry that would mean the primary focus is Data Governance definition rules understanding especially doing this incrementally through the use of data quality tools and then possibly story these standards of rules in a repository which has been commonly referred to as MDM.
+
+The reality is a business does not need to, want to, or have any desire to understand any of the inner workings.
+
+They are trying to meet certain key metrics that drive their business or in the case of an anomaly they need to understand how to drill into the details of that metric if it's not performing or over performing before to understand the causality.
+
+And the first platforms they are going to go to in every case is most likely Excel.
+
+Imagine if you will we were able to allow a business user or executive to simply point out that they had a few important key metrics in their business they needed to understand.
+
+First we would ask him to define in business terms their metrics and the formulas that they need to support them in Business terminology.
+
+Then we would ask them to provide us information to access the files with the appropriate information. Multiple individuals could contribute to this process. Any platform they desired should be available. So what's important is it would be a collaborative process or work flow.
+
+Then we would profile and or scan and/or analyze that data and building underlying metadata mart repository telling us how all of the data elements or any specific data quality issues and we would be able to generate suggestions or  defining the meaning of  the results and provide or include reference data sets. In essence generate the workflow.
+
+Given that we guide the clients through cleaning the data, suggesting match strategies for the duplication and relating the data we would then ask the client what specific metrics they would like to analyze. 
+
+We would be able to take the client from the business terminology through the system terminology down to the details of any underlying anomaly. Implemented this process in practice in various clients several times
+
+At this point we would be able to ask whether or not they would like these rules made available  in other systems and made available through open messages XML for simply implemented within their Profisee repository for any future data processed.
+
+In essence we would not only be providing basic MDM capabilities but we would be building a knowledgebase of resolving data quality and data relationship issues within a particular client for the business questions they're asking or more commonly known as domains. Obviously as we move forward and abstract at a high-level these rules in this knowledge would begin to accumulate within Profisee repositories and potentially could be shared or marketed as well. In essence a repository of best practices, based on actualized results
+
+Predictive capabilities.
+
+Given that our client received a certain level of maturity in defining business questions metrics and gathering rules we would then be in a position to apply these rules and implement them against data or additional company data or potential acquisition company's data and be able to relatively accurately predict issues aomolies or potential synergies.
+
+The Metedata Mart is the key.
+
+The key to all of capabilities explained above is the ability to scan information you gather intelligence and retain it in a open repository know when is a meta-data mart and then utilize code generation techniques to general application code as well as potential rules to be made available to other systems. I have extensive experience in with the team I have a place.
+
+Interestingly I have not seen any vendors actually provide this type of capability and I think the key is now being able to leverage the advancement in terms of capabilities out of the box being offered from Microsoft and focusing more closely on specifically the meta-data mart capabilities and basic data quality capabilities which we have extensive experiencing in implementing.
+
+
+
+Previous Funding and Future Funding Needs
+
+$5000 from Jordan Martz.
+
+$500,000  dollars of total funding.
+
+$300,000  for the development team
+$100,000 for admin.
+$100,000 for graphic, marketing, shows and webinars.
+
+Current Team and Required Skillsets
+
+Jordan Martz - CEO
+Ira Whiteside - Product Strategy / Solution Delivery
+Theresa Whiteside - VP Administration
+Nitin Khanna - Technical  Architect
+Victoria Stasiewicz - Director Client Delivery
+
+
+
+Business and Revenue Model
+
+By increasing market awareness of the information value chain  concepts, natural and heuristic  ability to easily and  common sense way of answering business. questions.
+
+Costs and Economics of the Business
+
+We are thinking $500,000. This funding would primarily be in any of the development cost of required functionality detailed in this document as well as administration and marketing.
+
+Plan For Growth and Scale
+
+By providing companies and easy to understand and easy to implement capability utilizing serverless technology can quickly provide answers to their business questions and relate there business concept to detailed data for both structured and unstructured data, 

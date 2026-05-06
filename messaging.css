@@ -1,0 +1,33 @@
+/* layout styles across the problemio project */ 
+#success 
+{
+	color: green; 
+	display:none;
+	
+}
+
+#warning
+{
+	border:5px solid #789;
+}
+
+#error
+{
+	color: red; 
+	display:none;
+}
+
+span.error
+{
+	color: red; 
+}
+
+span.red
+{
+	color:red
+}
+
+span.success
+{
+	color:green
+}

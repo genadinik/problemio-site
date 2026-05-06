@@ -1,0 +1,203 @@
+Business Plan For:  
+
+
+Discussion
+
+
+
+Detailed Product Overview
+
+The social trading app for friends and family 
+
+Creation of an application that is an online platform for individuals to come together as a group of 3 or more people (capped at 20) to invest as one entity. The application will walk the group through the process of setting up their own investment club and outline a framework they can work within. The legal structure of the investment club will fall under a partnership agreement. Each individual will be walked through the legal requirements of the partnership agreement and will be required to sign the relevant forms and agreements and provide forms of identification including TFN. The final stage of on-boarding is confirming how their investment club will run, however a template will be provided, an individual will have the ability to recommend a trade to the group. The group then has the ability to approve the trade to be executed. One member of the group will be designated to be the executor of the trades once all parties have approve the trade.
+
+Club Manager:
+
+Each club has a club manager who acts as the main point of contact between Voleo and investment clubs. This role can be given to another club member at any time.
+
+Proposal Majority
+
+The Proposal Majority is the minimum number/percentage of club members who must vote in favor of a trade proposal. Voleo’s default setting requires at least 51% of voters to approve a trade proposal.
+
+Quorum
+
+The Quorum is the minimum number of club members who must participate on a trade proposal in order for the trade to be successful. Voleo’s default setting requires at least 2 members to vote on each trade proposal, but this number grows as your club grows.
+
+Mark to market value
+
+Mark to Market Value refers to the fair value of your portfolio at a specific time. This number is important for investment clubs because the value of your club will change over time.
+
+Club motions
+
+Club Motions refer to changes that are requested in your club’s partnership agreement. For club motions to be approved, a super majority of 66% must vote “yes”.
+
+Legal structure - Partnership Agreement:
+
+Partnership name and business address;
+Names of the partners;
+Effective date of agreement, and commencement of Partnership;
+Maintenance of the Partnership account;
+Duties and limitations of each partner;
+Sharing of capital and property, profit or losses;
+Operation of partner’s shares;
+Rules governing dissolution of the Partnership;
+Terms concerning retirement, death, or expulsion of a partner; and 
+Dispute resolution.
+
+Why This Is Needed In The Marketplace
+
+There is currently no platform for Australian individuals to invest as one entity or form an investment club.
+
+If a family or group of friends want to invest together as a group they are required to set trust arrangements which cost up to $5,000
+
+Investing is becoming more and more popular 
+
+On 30 July 2017, Opposition leader Bill Shorten announced that a Labor Government, if elected, would introduce a standard minimum 30% tax rate from 1 July 2019 for discretionary trust distributions to mature beneficiaries over age 18. In circumstances where the minimum tax rate on discretionary trust distributions is lower than what would be paid under the normal marginal tax scales, the higher rate would apply.
+
+1. Retail investors (mums and dads) are restricted from investing collectively with friends and family due to the high costs involved of setting up trust structures ($5k) and a lack of knowledge on how to do so.
+
+2. There is no current social app or platform for individuals to invest with family and friends 
+
+3. High cost of brokerage restricting people who have not much money to invest (can be as low as $1.50)
+
+4. Ability to diversify your portfolio and reduce your overall risk due to the cheap brokerage costs 
+
+3. Retail investors are often unaware of how important asset allocation is to their portfolio, investor club provides an asset allocation framework as a resource
+
+4. If the labour government get elected there will be a minimum 30% tax rate on trust distributions to mature beneficiaries
+
+5. It creates a sense of community and belonging to a group
+
+Current Stage and Progress Thus Far
+
+Identified that Legal Vision are experienced Lawyers in setting up Investment Clubs already. 
+
+To do:
+
+Identify a broker to partner with (potentially CMC Markets)
+
+Identify an App designer company 
+
+
+
+Identified that Legal Vision are experienced Lawyers in setting up Investment Clubs already. 
+
+To do:
+
+Identify a broker to partner with (potentially CMC Markets)
+
+Identify an App designer company to design the App and also 
+
+
+
+Identified that Legal Vision are experienced Lawyers in setting up Investment Clubs already. 
+
+To do:
+
+Identify a broker to partner with (potentially CMC Markets)
+
+Identify an App designer company to design the App and also 
+
+Speak to Legal Vision and and explain that I am wanting to establish an investment club application.
+
+What would be the sell to them? 
+
+
+
+Identified that Legal Vision are experienced Lawyers in setting up Investment Clubs already. 
+
+To do:
+
+Identify a broker to partner with (potentially CMC Markets)
+
+Identify an App designer company to design the App and also 
+
+Speak to Legal Vision and and explain that I am wanting to establish an investment club application.
+
+What would be the sell to them? They would be a piece in the puzzle. For the app to work it would require a partnership with a broker and an app designer. In order for this app to be completed there needs to be a central entity that would facilitate and coordinate the process and implementation of the app. Myself and a team would sit in the middle, with Legal Vision, a broker and the app design team as conjoining entities. 
+
+
+
+Target Market and Users
+
+Target market 1:
+
+Mums and dads (retail investors) who are wanting to invest collectively 
+
+This may also be used by family members who may want to take advantage of tax savings. For example a middle class wealthy father may set up an investment club for his 2 children and wife. This would then split the capital gains between the four individuals and may also mean the tax paid on the other members will be heavily reduced due to the income brackets other members may be on.
+
+Target market 2.
+
+Inexperienced investors 
+
+These individuals may not be confident enough on their own to invest but would more willing to pool their funds with people they trust and are capable of providing safe returns
+
+
+
+Target market 3: 
+
+Experienced individual investors who have been investing for 5 years or more. 
+
+These individuals would often have friends who would be interested in sharing ideas and combining knowledge as a ‘speccy’ pool of funds. This would be used as an entertainment app where they would invest aggressively and hold annual AGM meetings.
+
+Gender - Male
+
+Age - 20+
+
+Risk appetite - high level of risk
+
+Major Challenges
+
+1. Legal requirements by ASIC and Government
+- Must be aware of the differences of Partnership agreements between states
+
+2. Sourcing and Implementing the legal structure on the application
+
+3. Creating the social trading app and maintenance 
+
+4. Partnering with a broker
+
+Market Size
+
+11 million retail investors
+
+Competition and How This Business Is Different
+
+Legal Vision
+
+Marketing Plan
+
+Through Instagram/facebook/YouTube targeting anything investment related
+
+Previous Funding and Future Funding Needs
+
+Funding for:
+
+1. App creation and maintenance 
+
+2. Abiding to the legal requirements and the setting up of the legal partnership structures
+
+3. Fee for service to the broker
+
+4. Marketing 
+
+Current Team and Required Skillsets
+
+
+
+Business and Revenue Model
+
+Free to join and create an account
+
+25$ per trade for each group
+
+Take a clip of each transaction 
+
+In app purchases for research reports 
+
+Costs and Economics of the Business
+
+
+
+Plan For Growth and Scale
+

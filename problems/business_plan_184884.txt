@@ -1,0 +1,72 @@
+Business Plan For:  Party community app
+
+
+Discussion
+
+People need to have parties more often. Life is short and we gotta celebrate it while we are here
+
+Consider it the Uber of clubs
+
+Detailed Product Overview
+
+Party map where you can find nearby party’s
+
+You can add your own party to a party map and set the door entrance price
+
+You’ll have a list of people who attended your previous parties where you can market to them about your future parties
+
+Users will be able to rate party host 
+
+Party host can rate and ban users 
+
+Users will be able to promote a party and get reward points plus a cut of the door fee if the party host chooses 
+
+The person with the highest amount of party points will appear on a reality television show brought to you by slaton media. The show will be called travel party friends 
+
+Why This Is Needed In The Marketplace
+
+There are a growing number of people locked away in their rooms playing games all day without human interaction
+
+Current Stage and Progress Thus Far
+
+We are in the development stage with one design completed
+
+Target Market and Users
+
+Target market is college students 18-26
+
+Major Challenges
+
+Funding, the servers are going to cost money and hiring programmers to complete the project
+
+Market Size
+
+Very large
+
+Competition and How This Business Is Different
+
+There is no real competition. We are taking something that naturally happens on campus and making it into an app to stream line the activity. Basically structuring the path of a market that is invisible 
+
+Marketing Plan
+
+Users will be able to earn points and money by promoting other users parties, it’s a self promoting app
+
+Previous Funding and Future Funding Needs
+
+I have no money raised yet. But I would like to raise about 10k-20k to create and maintain the demand
+
+Current Team and Required Skillsets
+
+The current team is me and my brother Alex. His experience is cyber security and mine is marketing, programming and general business experience 
+
+Business and Revenue Model
+
+We will get a percentage of every entrance fee per every user going to a party anywhere in the world
+
+Costs and Economics of the Business
+
+Most of the cost is going to come from keeping the databases running smoothly and hiring programmers who will work on bugs and new code. customer support as well
+
+Plan For Growth and Scale
+
+Marketing

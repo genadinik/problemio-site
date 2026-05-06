@@ -1,0 +1,114 @@
+Business Plan For:  
+
+
+Discussion
+
+
+
+Detailed Product Overview
+
+Desarrollo de espacios de bodega con la finalidad de alquilarlos, ya sea por día, semana o mes.
+Los mismos idealmente deben ser de 30m2, con paredes livianas y seguras, que a su vez permitan unir varias a la vez, de acuerdo a las necesidades específicas del cliente o Mercado.
+
+Why This Is Needed In The Marketplace
+
+En la zona donde se encuentra ubicado el inmueble, hay 3 mercados en sus alrededores y múltiples comercios como lo es venta de ropa, ventas de productos para el hogar y productos de tipo plástico, que requieren de una bodega para desalmacenar sus productos para luego distribuirlos. 
+La facilidad logística de la zona es favorable para el desarrollo del negocio indicado, ya que incluso, el inmueble se encuentra ubicado contiguo a un parqueo.
+
+Current Stage and Progress Thus Far
+
+El proyecto se encuentra en etapa de planeación y análisis. 
+El inmueble, sin embargo, se encuentra apto para realizar las divisiones necesarias.
+
+Target Market and Users
+
+-Tiendas y Distribuidoras de Ropa
+-Distribuidores de Plásticos 
+-Comerciantes del Mercado Borbón
+-Vendedores Esporádicos 
+-Bodegaje mobiliario y menaje casa o negocio. 
+
+Major Challenges
+
+-Manejo efectivo de la seguridad 
+-Mantener más del 70% de ocupación 
+
+
+Market Size
+
+En los alrededores de la zona existen principalmente locales comerciales utilizados como bodegas. 
+Como referencia, Bodegas existentes son de dimensiones de más de 120 m2, cuyo precio ronda los $1200.
+A este análisis le falta verificar a profundidad la disponibilidad de las mismas en la zona. 
+
+Competition and How This Business Is Different
+
+Como se menciona en el apartado de tamaño de Mercado. Existen opciones de bodegaje, pero no abundan las que sean de un tamaño pequeño (30m2) y que además puedan ser ampliadas. 
+Esa diferenciación en disponibilidad de m2 es la que puede favorecer la ocupación. 
+
+Marketing Plan
+
+El Plan de Mercadeo debido al tipo de Mercado puede consistir en ofrecer puerta a puerta en los alrededores del inmueble el servicio de bodegaje. Así como el volanteo con la información destacada.
+A su vez, promocionar por canales digitales el negocio, para los fines que se consideran no principales. (Menaje Casa, Documentación y otros) 
+
+Previous Funding and Future Funding Needs
+
+El financiamiento inicial será aportado por los dueños del inmueble. 
+
+Current Team and Required Skillsets
+
+Idealmente se debe contar con una persona que administre el inmueble y otra que lo vigile.
+Sus funciones esenciales son:
+1. Administración general
+2. Cobro y pagos 
+3. Búsqueda de nuevos clientes 
+4. Administración Redes Sociales 
+
+
+Business and Revenue Model
+
+Modelo de Negocio e Ingresos:
+
+1. Se construyen las bodegas, dadas las condiciones favorables de la zona y el bajo costo que implica su desarrollo.
+2. A través de las estrategias de mercadeo (publicidad de primera mano, redes sociales y otras) se ofrece el producto a la clientela en general.
+3. Dependiendo del metraje requerido se negocia con el cliente el precio de la misma, que para términos de este Plan de Negocios se tomará el de $10/m2
+
+Costs and Economics of the Business
+
+-Costos Asociados al Desarrollo o Construcción:
+Dependerá del tipo de material que se utilice.
+A modo exclusivamente de Referencia:
+Malla Electrosoldada ya instalada tiene un costo de ₡22000 por metro lineal, por lo que en 16 metros lineales que podría ser lo requerido para 30m2, se calcula un costo de ₡352000 por bodega, en caso de requerir techo del mismo material se requieren aproximadamente 10 metros lineales de malla, que implican un costo adicional de ₡220000. La instalación eléctrica por unidad tiene un costo aproximado de ₡100000 que incluye el cableado entubado y lámpara fluorescente. 
+Resúmen:
+Costo unidad Con techo: ₡672000
+Costo unidad Sin techo: ₡452000 
+Costo 12 unidades con techo: ₡8064000
+Costo 12 unidades sin techo: ₡5424000
+
+-Costos Fijos:
+Potenciales no obligatorios:
+Seguridad 24/7= ₡900.000 mensuales 
+
+Potenciales Obligatorios 
+Electricidad= ₡120000 (Asumiendo el consumo de 12 lámparas fluorescentes por 8 horas diarias) 
+Agua= ₡20000 (Uso de Batería común de baños y pila) 
+
+-Utilidades:
+Panorama Pesimista: en este panorama hay una ocupación del 25% al mes y genera una UAIIG de $1200
+El tiempo de retorno de inversión asumiendo una costo de construcción de $13176 es de 10,98 meses.
+
+Panorama Conservador: tomamos en cuenta una ocupación del 50% y nos arroja una UAIIG de $2400
+El tiempo de retorno de inversión asumiendo una costo de construcción de $13176 es de 5,49 meses.
+
+Panorama Alentador: Se considera una ocupación del 90%, generando una utilidad de $3240
+El tiempo de retorno de inversión asumiendo una costo de construcción de $13176 es de 4,06 meses.
+
+Panorama Perfecto: La ocupación es de un 100% y nos genera una UAIIG de $3600.
+El tiempo de retorno de inversión asumiendo una costo de construcción de $13176 es de 3,66 meses. 
+
+(Los cálculos no incluyen los costos asociados a impuestos o pago de patentes que también deben ser tomados en cuenta)
+
+
+
+Plan For Growth and Scale
+
+El plan de desarrollo incluye la creación del mismo concepto en otro piso del inmueble, aprovechando las condiciones favorables del mismo. 
